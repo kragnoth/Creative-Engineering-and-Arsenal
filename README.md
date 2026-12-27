@@ -21,11 +21,14 @@ What's in the arsenal: [`arsenal/README.md`](arsenal/README.md). What changed: [
 - Optional: JEI, Jade. For the arsenal also Curios.
 
 ## Build
-With Create Reforged's source checked out beside this repository as `create-reforged`, and JDK 25:
+You need JDK 25, and the source of [Create Reforged](https://github.com/kragnoth/create-reforged-public) beside this repository, in a folder called `create-reforged`:
 ```
-cd mod; ./gradlew build
+git clone https://github.com/kragnoth/Creative-Engineering-and-Arsenal
+git clone https://github.com/kragnoth/create-reforged-public create-reforged
+cd Creative-Engineering-and-Arsenal/mod
+./gradlew build
 ```
-If the checkout is somewhere else, add `-Pcreate_dir=<path to it>`. This makes both jars: `mod/build/libs/creativeengineering-neoforge-26.1.2-<version>.jar` and `arsenal/build/libs/creativearsenal-neoforge-26.1.2-<version>.jar`. `./gradlew runClient` starts a client with both mods, JEI, Jade and Curios (`-Pdev_jade=false` drops Jade); `./gradlew runBaseClient` starts the base mod alone.
+If Create Reforged is somewhere else, add `-Pcreate_dir=<path to it>`. This makes both jars: `mod/build/libs/creativeengineering-neoforge-26.1.2-<version>.jar` and `arsenal/build/libs/creativearsenal-neoforge-26.1.2-<version>.jar`. `./gradlew runClient` starts a client with both mods, JEI, Jade and Curios (`-Pdev_jade=false` drops Jade); `./gradlew runBaseClient` starts the base mod alone.
 
 Tests, for both mods and for the base alone:
 ```
