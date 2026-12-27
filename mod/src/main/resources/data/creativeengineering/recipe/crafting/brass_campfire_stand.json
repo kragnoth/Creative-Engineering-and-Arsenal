@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "create:brass_scaffolding",
+    "create:brass_sheet"
+  ],
+  "result": {
+    "id": "creativeengineering:brass_campfire_stand",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:harpoon_gun (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:harpoon_bolt",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 8.0,
+  "velocity": 2.6,
+  "spread": 0.3,
+  "reload_ticks": 40,
+  "cooldown": 15,
+  "recoil": 5.0,
+  "auto": false,
+  "air": 4,
+  "report": "pneumatic",
+  "shot": "harpoon",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "fixed",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "reload_sounds": "harpoon",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.873,
+    0.349,
+    0.232
+  ]
+}

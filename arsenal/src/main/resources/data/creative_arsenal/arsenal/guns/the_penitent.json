@@ -1,0 +1,38 @@
+{
+  "_comment": "Stats for creative_arsenal:the_penitent (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grapeshot",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 10,
+  "damage": 3.0,
+  "velocity": 3.5,
+  "spread": 11.0,
+  "reload_ticks": 55,
+  "cooldown": 20,
+  "recoil": 12.0,
+  "auto": false,
+  "air": 0,
+  "report": "black_powder",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "muzzle",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [
+    {
+      "effect": "minecraft:wither",
+      "ticks": 60,
+      "amplifier": 1
+    }
+  ],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.579,
+    0.352,
+    0.308
+  ]
+}

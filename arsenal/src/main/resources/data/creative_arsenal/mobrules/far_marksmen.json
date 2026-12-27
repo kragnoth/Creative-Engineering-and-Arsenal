@@ -1,0 +1,41 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): far from world spawn, a rare skeleton marksman with a rifle and a sharp eye. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -5,
+  "group": "creative_arsenal_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:parched"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "distance_from_spawn": {
+      "min": 2500
+    },
+    "chance": 0.03
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creative_arsenal:bolt_action_rifle",
+        "weight": 3
+      },
+      {
+        "item": "creative_arsenal:marksman_rifle",
+        "weight": 1
+      },
+      {
+        "item": "creative_arsenal:lever_rifle",
+        "weight": 2
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.08
+    }
+  },
+  "add_tags": [
+    "creative_arsenal.marksman"
+  ]
+}

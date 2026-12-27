@@ -1,0 +1,22 @@
+{
+  "_comment": "Stats for creative_arsenal:kiln_mortar. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:napalm_canister",
+  "per_item": 4,
+  "reload_style": "fixed",
+  "reload_sounds": "tank",
+  "report": "fuel",
+  "shot": "napalm",
+  "capacity": 4,
+  "damage": 4,
+  "velocity": 1.5,
+  "spread": 1.5,
+  "reload_ticks": 60,
+  "cooldown": 20,
+  "recoil": 9,
+  "draw": 20,
+  "muzzle": [
+    1.668,
+    0.352,
+    0.249
+  ]
+}

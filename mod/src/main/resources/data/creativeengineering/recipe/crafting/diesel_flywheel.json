@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CCC",
+    "CXC",
+    "CCC"
+  ],
+  "key": {
+    "C": "#c:ingots/cast_iron",
+    "X": "create:shaft"
+  },
+  "result": {
+    "id": "creativeengineering:diesel_flywheel",
+    "count": 1
+  }
+}

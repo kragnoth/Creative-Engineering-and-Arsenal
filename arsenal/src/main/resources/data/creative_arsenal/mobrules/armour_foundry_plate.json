@@ -1,0 +1,69 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): fortress guards. Wither skeletons are fire-proof anyway, so a full suit gives them nothing extra against lava. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_armour",
+  "conditions": {
+    "mobs": [
+      "minecraft:wither_skeleton"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "chance": 0.02
+  },
+  "equipment": {
+    "sets": [
+      {
+        "weight": 3,
+        "head": {
+          "item": "creative_arsenal:foundry_plate_helmet"
+        }
+      },
+      {
+        "weight": 3,
+        "chest": {
+          "item": "creative_arsenal:foundry_plate_chestplate"
+        }
+      },
+      {
+        "weight": 2,
+        "legs": {
+          "item": "creative_arsenal:foundry_plate_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:foundry_plate_boots"
+        }
+      },
+      {
+        "weight": 2,
+        "head": {
+          "item": "creative_arsenal:foundry_plate_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:foundry_plate_chestplate"
+        }
+      },
+      {
+        "weight": 1,
+        "head": {
+          "item": "creative_arsenal:foundry_plate_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:foundry_plate_chestplate"
+        },
+        "legs": {
+          "item": "creative_arsenal:foundry_plate_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:foundry_plate_boots"
+        }
+      }
+    ],
+    "drop_chance": {
+      "head": 0.01,
+      "chest": 0.01,
+      "legs": 0.01,
+      "feet": 0.01
+    }
+  }
+}

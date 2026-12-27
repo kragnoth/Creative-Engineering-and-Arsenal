@@ -1,0 +1,15 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    "#c:stripped_logs",
+    {
+      "ingredient": "#c:creosote",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:treated_log"
+    }
+  ]
+}

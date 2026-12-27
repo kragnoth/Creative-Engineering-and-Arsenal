@@ -1,0 +1,17 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "ingredient": "#c:heavy_oil",
+      "amount": 100
+    },
+    "#c:slime_balls"
+  ],
+  "results": [
+    {
+      "id": "creative_arsenal:rubber_sheet",
+      "count": 2
+    }
+  ]
+}

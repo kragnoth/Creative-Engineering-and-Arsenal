@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "creative_arsenal:millwright_harness" }],
+    "humanoid_leggings": [{ "texture": "creative_arsenal:millwright_harness" }],
+    "humanoid_baby": [{ "texture": "creative_arsenal:millwright_harness" }]
+  }
+}

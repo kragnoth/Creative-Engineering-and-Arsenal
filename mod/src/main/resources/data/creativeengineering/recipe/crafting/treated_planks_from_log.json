@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#creativeengineering:treated_logs"
+  ],
+  "result": {
+    "id": "creativeengineering:treated_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:flare_pistol (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:flare",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 3.0,
+  "velocity": 2.0,
+  "spread": 1.0,
+  "reload_ticks": 30,
+  "cooldown": 10,
+  "recoil": 4.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "flare",
+  "spin_up": 0,
+  "draw": 5,
+  "reload_style": "fixed",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.192,
+    0.365,
+    0.248
+  ]
+}

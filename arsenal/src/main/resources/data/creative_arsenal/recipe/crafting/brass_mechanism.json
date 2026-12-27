@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "BNB"
+  ],
+  "key": {
+    "C": "create:cogwheel",
+    "B": "#c:plates/brass",
+    "N": "#c:nuggets/iron"
+  },
+  "result": {
+    "id": "creative_arsenal:brass_mechanism",
+    "count": 1
+  }
+}

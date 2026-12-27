@@ -1,0 +1,28 @@
+{
+  "_about": "Set bonuses for Refinery Hazard (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 2,
+      "when": "always",
+      "immune": [
+        "minecraft:poison",
+        "minecraft:nausea"
+      ]
+    },
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:burning_time",
+          "amount": -0.5,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "immune": [
+        "minecraft:hunger",
+        "minecraft:wither"
+      ]
+    }
+  ]
+}

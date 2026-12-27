@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "creativeengineering:coal_coke"
+  },
+  "result": {
+    "id": "creativeengineering:coke_block",
+    "count": 1
+  }
+}

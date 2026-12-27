@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "#creativeengineering:gunpowder_carbon",
+    "#c:dusts/sulfur",
+    "#c:dusts/saltpeter"
+  ],
+  "results": [
+    {
+      "id": "minecraft:gunpowder",
+      "count": 3
+    }
+  ]
+}

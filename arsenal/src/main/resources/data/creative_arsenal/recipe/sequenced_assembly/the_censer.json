@@ -1,0 +1,75 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "creative_arsenal:steel_barrel",
+  "loops": 1,
+  "results": [
+    {
+      "id": "creative_arsenal:the_censer"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_firearm",
+        "minecraft:fermented_spider_eye"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_firearm",
+        "creative_arsenal:steel_mechanism"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_firearm",
+        "creative_arsenal:gun_stock"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        "creative_arsenal:incomplete_firearm"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_firearm"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_firearm",
+        "creative_arsenal:the_censer_blueprint"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_firearm"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_arsenal:incomplete_firearm"
+  }
+}

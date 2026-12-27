@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/mead_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1857478
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

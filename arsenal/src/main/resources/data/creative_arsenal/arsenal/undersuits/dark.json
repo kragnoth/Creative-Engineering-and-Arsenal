@@ -1,0 +1,27 @@
+{
+  "_about": "Dark Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "attributes": [
+        {
+          "attribute": "minecraft:sneaking_speed",
+          "amount": 0.1,
+          "operation": "add_value"
+        }
+      ]
+    },
+    {
+      "suits": [
+        "fogwalker",
+        "night_choir"
+      ],
+      "pieces": 2,
+      "effects": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ]
+    }
+  ]
+}

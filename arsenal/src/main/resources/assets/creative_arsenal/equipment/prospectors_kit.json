@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "creative_arsenal:prospectors_kit" }],
+    "humanoid_leggings": [{ "texture": "creative_arsenal:prospectors_kit" }],
+    "humanoid_baby": [{ "texture": "creative_arsenal:prospectors_kit" }]
+  }
+}

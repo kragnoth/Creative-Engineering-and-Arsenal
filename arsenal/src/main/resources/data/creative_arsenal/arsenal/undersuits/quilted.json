@@ -1,0 +1,27 @@
+{
+  "_about": "Quilted Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "attributes": [
+        {
+          "attribute": "minecraft:burning_time",
+          "amount": -0.2,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "suits": [
+        "foundry_plate"
+      ],
+      "pieces": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.05,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS"
+  ],
+  "key": {
+    "S": "#c:plates/iron"
+  },
+  "result": {
+    "id": "creative_arsenal:iron_barrel",
+    "count": 1
+  }
+}

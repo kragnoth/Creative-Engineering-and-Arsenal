@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "creativeengineering:asphalt"
+  },
+  "result": {
+    "id": "creativeengineering:asphalt_slab",
+    "count": 6
+  }
+}

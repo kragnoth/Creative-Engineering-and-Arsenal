@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SNS",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "N": "#c:nuggets/iron",
+    "S": "#c:plates/iron"
+  },
+  "result": {
+    "id": "creative_arsenal:empty_canister",
+    "count": 2
+  }
+}

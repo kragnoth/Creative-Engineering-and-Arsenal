@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:coach_gun (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:shotgun_shell",
+  "per_item": 1,
+  "capacity": 2,
+  "pellets": 7,
+  "damage": 3.0,
+  "velocity": 4.0,
+  "spread": 9.0,
+  "reload_ticks": 45,
+  "cooldown": 8,
+  "recoil": 10.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "rounds",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "reload_sounds": "break_action",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.165,
+    0.361,
+    0.258
+  ]
+}

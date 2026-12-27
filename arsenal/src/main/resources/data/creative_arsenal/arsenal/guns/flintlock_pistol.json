@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:flintlock_pistol (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:powder_and_ball",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 9.0,
+  "velocity": 5.0,
+  "spread": 2.0,
+  "reload_ticks": 45,
+  "cooldown": 12,
+  "recoil": 7.0,
+  "auto": false,
+  "air": 0,
+  "report": "black_powder",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 5,
+  "reload_style": "muzzle",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.328,
+    0.352,
+    0.25
+  ]
+}

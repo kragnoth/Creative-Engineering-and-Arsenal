@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:pipe_pistol (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:powder_and_ball",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 7.0,
+  "velocity": 4.5,
+  "spread": 3.5,
+  "reload_ticks": 50,
+  "cooldown": 12,
+  "recoil": 7.0,
+  "auto": false,
+  "air": 0,
+  "report": "black_powder",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 5,
+  "reload_style": "muzzle",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.3,
+    0.352,
+    0.261
+  ]
+}

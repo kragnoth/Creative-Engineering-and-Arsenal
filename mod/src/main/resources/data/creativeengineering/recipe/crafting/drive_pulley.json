@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "create:cogwheel",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "creativeengineering:drive_pulley",
+    "count": 1
+  }
+}

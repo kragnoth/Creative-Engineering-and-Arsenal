@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/cast_iron"
+  },
+  "result": {
+    "id": "creativeengineering:cast_iron_ingot",
+    "count": 1
+  }
+}

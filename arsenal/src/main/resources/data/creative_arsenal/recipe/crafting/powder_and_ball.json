@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "#c:nuggets/iron",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "creative_arsenal:powder_and_ball",
+    "count": 4
+  }
+}

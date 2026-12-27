@@ -1,0 +1,17 @@
+{
+  "_about": "Set bonuses for Penitent's (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:max_health",
+          "amount": -4,
+          "operation": "add_value"
+        }
+      ],
+      "lifesteal": 0.12
+    }
+  ]
+}

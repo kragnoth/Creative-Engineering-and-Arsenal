@@ -1,0 +1,24 @@
+# Third-party material, never committed
+ref/
+srv/
+jars/
+*.jar
+minecraft_decompiled*/
+NeoForge-*/
+__pycache__/
+*.pyc
+# Gradle (future mod sources)
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+
+# Excalibur pack (licensed to Kragnoth by waiver; never commit)
+excalibur/
+
+# Gradle wrapper must be committed (overrides *.jar above)
+!mod/gradle/wrapper/gradle-wrapper.jar
+# Mob Rules for the dev runs
+!mod/libs/mobrules-*.jar

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:charcoal",
+    "minecraft:bone_meal",
+    "#c:dusts/sulfur"
+  ],
+  "result": {
+    "id": "creative_arsenal:incense",
+    "count": 2
+  }
+}

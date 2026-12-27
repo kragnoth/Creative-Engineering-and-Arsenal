@@ -1,0 +1,24 @@
+{
+  "_comment": "Stats for creative_arsenal:thunderhead_volley_gun. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "fixed",
+  "reload_sounds": "belt",
+  "auto": true,
+  "pellets": 3,
+  "capacity": 60,
+  "damage": 5,
+  "velocity": 7,
+  "spread": 3,
+  "reload_ticks": 120,
+  "cooldown": 4,
+  "spin_up": 10,
+  "recoil": 3,
+  "draw": 20,
+  "slows_while_firing": true,
+  "muzzle": [
+    1.797,
+    0.28,
+    1.012
+  ],
+  "hold": "heavy"
+}

@@ -1,0 +1,139 @@
+{
+  "sources": [
+    {
+      "type": "creativeengineering:recolor",
+      "tint": "#C9D3DE",
+      "saturation": 0.12,
+      "contrast": 1.1,
+      "brightness": -0.04,
+      "sprites": [
+        {
+          "source": "create:block/fluid_tank",
+          "target": "creativeengineering:block/vat_tank"
+        },
+        {
+          "source": "create:block/fluid_tank_connected",
+          "target": "creativeengineering:block/vat_tank_connected"
+        },
+        {
+          "source": "create:block/fluid_tank_top",
+          "target": "creativeengineering:block/vat_tank_top"
+        },
+        {
+          "source": "create:block/fluid_tank_top_connected",
+          "target": "creativeengineering:block/vat_tank_top_connected"
+        },
+        {
+          "source": "create:block/fluid_tank_inner",
+          "target": "creativeengineering:block/vat_tank_inner"
+        },
+        {
+          "source": "create:block/fluid_tank_inner_connected",
+          "target": "creativeengineering:block/vat_tank_inner_connected"
+        },
+        {
+          "source": "create:block/fluid_tank_window",
+          "target": "creativeengineering:block/vat_tank_window"
+        },
+        {
+          "source": "create:block/fluid_tank_window_single",
+          "target": "creativeengineering:block/vat_tank_window_single"
+        },
+        {
+          "source": "create:block/pipes",
+          "target": "creativeengineering:block/steel_pipes"
+        },
+        {
+          "source": "create:block/pipes_connected",
+          "target": "creativeengineering:block/steel_pipes_connected"
+        },
+        {
+          "source": "create:block/fluid_valve",
+          "target": "creativeengineering:block/steel_valve",
+          "fills": [
+            {
+              "rect": [
+                0.625,
+                0.09375,
+                0.875,
+                0.375
+              ],
+              "from": [
+                0.609375,
+                0.109375
+              ]
+            },
+            {
+              "rect": [
+                0.65625,
+                0.125,
+                0.84375,
+                0.34375
+              ],
+              "from": [
+                0.765625,
+                0.078125
+              ]
+            },
+            {
+              "rect": [
+                0.6875,
+                0.15625,
+                0.71875,
+                0.1875
+              ],
+              "from": [
+                0.609375,
+                0.109375
+              ]
+            },
+            {
+              "rect": [
+                0.6875,
+                0.28125,
+                0.71875,
+                0.3125
+              ],
+              "from": [
+                0.609375,
+                0.109375
+              ]
+            },
+            {
+              "rect": [
+                0.78125,
+                0.15625,
+                0.8125,
+                0.1875
+              ],
+              "from": [
+                0.609375,
+                0.109375
+              ]
+            },
+            {
+              "rect": [
+                0.78125,
+                0.28125,
+                0.8125,
+                0.3125
+              ],
+              "from": [
+                0.609375,
+                0.109375
+              ]
+            }
+          ]
+        },
+        {
+          "source": "create:block/valve_open",
+          "target": "creativeengineering:block/steel_valve_open"
+        },
+        {
+          "source": "create:block/valve_closed",
+          "target": "creativeengineering:block/steel_valve_closed"
+        }
+      ]
+    }
+  ]
+}

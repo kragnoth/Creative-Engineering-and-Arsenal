@@ -1,0 +1,24 @@
+{
+  "_about": "Rubber Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "immune": [
+        "minecraft:nausea"
+      ]
+    },
+    {
+      "suits": [
+        "refinery_hazard_suit",
+        "salvage_diver"
+      ],
+      "pieces": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:oxygen_bonus",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

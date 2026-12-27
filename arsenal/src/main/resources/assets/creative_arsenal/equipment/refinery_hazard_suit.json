@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "creative_arsenal:refinery_hazard_suit" }],
+    "humanoid_leggings": [{ "texture": "creative_arsenal:refinery_hazard_suit" }],
+    "humanoid_baby": [{ "texture": "creative_arsenal:refinery_hazard_suit" }]
+  }
+}

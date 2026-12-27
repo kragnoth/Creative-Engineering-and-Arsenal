@@ -1,0 +1,14 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "ingredient": "#c:heavy_oil",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:paraffin_wax"
+    }
+  ]
+}

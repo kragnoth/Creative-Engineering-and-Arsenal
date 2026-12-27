@@ -1,0 +1,27 @@
+{
+  "_about": "Leather Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ]
+    },
+    {
+      "suits": [
+        "scrapwright_rig"
+      ],
+      "pieces": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

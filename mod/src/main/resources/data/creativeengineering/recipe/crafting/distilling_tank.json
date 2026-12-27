@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " V ",
+    "PTP",
+    "PPP"
+  ],
+  "key": {
+    "V": "create:fluid_valve",
+    "T": "create:fluid_tank",
+    "P": "#c:plates/copper"
+  },
+  "result": {
+    "id": "creativeengineering:distilling_tank",
+    "count": 1
+  }
+}

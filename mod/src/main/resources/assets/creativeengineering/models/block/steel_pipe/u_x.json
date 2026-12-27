@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/fluid_pipe/u_x",
+  "textures": {
+    "0": "creativeengineering:block/steel_pipes_connected",
+    "particle": "creativeengineering:block/steel_pipes"
+  }
+}

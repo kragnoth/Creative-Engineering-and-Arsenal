@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "creativeengineering:asphalt",
+  "result": {
+    "id": "creativeengineering:asphalt_stairs",
+    "count": 1
+  }
+}

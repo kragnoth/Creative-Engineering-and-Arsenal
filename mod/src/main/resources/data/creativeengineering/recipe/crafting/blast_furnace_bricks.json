@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NBN",
+    "BSB",
+    "NBN"
+  ],
+  "key": {
+    "B": "minecraft:bricks",
+    "N": "minecraft:nether_brick",
+    "S": "#c:plates/blister_steel"
+  },
+  "result": {
+    "id": "creativeengineering:blast_furnace_bricks",
+    "count": 2
+  }
+}

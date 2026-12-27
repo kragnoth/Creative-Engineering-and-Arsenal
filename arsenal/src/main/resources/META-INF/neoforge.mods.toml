@@ -1,0 +1,60 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${arsenal_license}"
+
+[[mods]]
+modId="${arsenal_id}"
+version="${mod_version}"
+displayName="${arsenal_name}"
+authors="${mod_authors}"
+description='''${arsenal_description}'''
+credits="Gun models, textures and sounds are from Scorched Guns 2 by Ribs498 (GPL-3.0-or-later). Armour art is from Protection Pixel by JEDIGD (AFL-3.0). The iron tones on some guns are sampled from Excalibur by Maffhew, used with permission."
+# Third-person gun arm poses are added to vanilla's HumanoidModel.ArmPose (client/arsenal/GunArmPoses).
+enumExtensions="META-INF/enumextensions.json"
+
+[[dependencies.${arsenal_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${arsenal_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${arsenal_id}]]
+    modId="create"
+    type="required"
+    versionRange="${create_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+
+# An addon: its recipes, press dies and gun oiling use Creative Engineering's.
+[[dependencies.${arsenal_id}]]
+    modId="${mod_id}"
+    type="required"
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${arsenal_id}]]
+    modId="mobrules"
+    type="optional"
+    versionRange="[0.10.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Undersuits are worn in Curios' body slot.
+[[dependencies.${arsenal_id}]]
+    modId="curios"
+    type="optional"
+    versionRange="[15.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[mixins]]
+config = "creative_arsenal.mixins.json"

@@ -1,0 +1,72 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): drowned salvage divers. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_armour",
+  "conditions": {
+    "mobs": [
+      "minecraft:drowned"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "distance_from_spawn": {
+      "min": 500
+    },
+    "chance": 0.03
+  },
+  "equipment": {
+    "sets": [
+      {
+        "weight": 3,
+        "head": {
+          "item": "creative_arsenal:salvage_diver_helmet"
+        }
+      },
+      {
+        "weight": 3,
+        "chest": {
+          "item": "creative_arsenal:salvage_diver_chestplate"
+        }
+      },
+      {
+        "weight": 2,
+        "legs": {
+          "item": "creative_arsenal:salvage_diver_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:salvage_diver_boots"
+        }
+      },
+      {
+        "weight": 2,
+        "head": {
+          "item": "creative_arsenal:salvage_diver_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:salvage_diver_chestplate"
+        }
+      },
+      {
+        "weight": 1,
+        "head": {
+          "item": "creative_arsenal:salvage_diver_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:salvage_diver_chestplate"
+        },
+        "legs": {
+          "item": "creative_arsenal:salvage_diver_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:salvage_diver_boots"
+        }
+      }
+    ],
+    "drop_chance": {
+      "head": 0.03,
+      "chest": 0.03,
+      "legs": 0.03,
+      "feet": 0.03
+    }
+  }
+}

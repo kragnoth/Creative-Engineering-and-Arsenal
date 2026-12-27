@@ -1,0 +1,61 @@
+Creative Arsenal
+Copyright (c) 2026 Kragnoth
+
+Creative Arsenal mixes Kragnoth's own work with material derived from other
+projects. Each file under arsenal/ falls under exactly one of sections 1 to 3 below.
+Full licence texts are in LICENSES/. Credits and the list of changes made to
+derived material are in CREDITS.md.
+
+Paths starting with .../ are below
+arsenal/src/main/resources/assets/creative_arsenal/
+
+1. Kragnoth's own work: GPL-3.0-or-later (LICENSES/GPL-3.0-or-later.txt)
+   Everything under arsenal/ that sections 2 and 3 don't list: the Java source,
+   build files, docs, data (recipes, loot, tags, gun and suit stats), lang, item
+   and equipment definitions, and the models and textures drawn for this mod
+   (docs/art-sources.md, at the root of the repository, lists the item sprites
+   that replaced art altered from the Excalibur resource pack; none of that art
+   is left under arsenal/).
+   The licence texts in LICENSES/ keep their own terms.
+
+2. Derived from Scorched Guns 2 by Ribs498: GPL-3.0-or-later
+   (LICENSES/GPL-3.0-or-later.txt)
+   - .../textures/item/gun/
+   - .../textures/item/ammo/ (except diesel_canister, kerosene_canister,
+     harpoon_bolt and incense, which are section 1)
+   - .../textures/item/part/ and .../models/item/part/
+   - the gun and gun-part item models in .../models/item/ that carry a "credit"
+     field naming Scorched Guns 2
+   - .../sounds/gun/ and .../gun_parts.json
+   These files were taken from Scorched Guns 2 and, apart from the sounds (copied
+   and renamed), modified (recoloured, split, kitbashed) by Kragnoth in 2026-11.
+
+3. Derived from Protection Pixel by JEDIGD: AFL-3.0 (LICENSES/AFL-3.0.txt)
+   Licensed under the Academic Free License version 3.0
+   - .../armour/
+   - .../textures/entity/equipment/ and .../textures/item/armour/
+   - the armour icon models in .../models/item/ that carry a "credit" field
+     naming Protection Pixel
+   These files were modified (kitbashed, recoloured) by Kragnoth in 2026-11
+   and 2026-12. The icon models say so in their "credit" field; for the other
+   files, which have no such field, this entry is the notice. The unmodified
+   originals are not part of this mod or of the public repository.
+
+4. Excalibur resource pack by Maffhew (CC BY-NC-ND 3.0): colours only
+   No picture under arsenal/ is altered from Excalibur. These use colours sampled
+   from its textures, or from older art of ours that was altered from it:
+   - the iron tones on the scavenger, frontier and relic guns (section 2)
+   - some of the blister steel tones on the workshop guns (section 2) and on the
+     millwright_harness, salvage_diver and trench_kit suits (section 3)
+   They were sampled under Maffhew's waiver, which is to Kragnoth only; this file
+   passes on no permission to use Excalibur itself.
+
+Not part of this mod
+   - Creative Engineering, Create and vanilla textures are referenced by resource
+     id at runtime, not included.
+
+Guns and armour in one mod
+   The gun material (section 2) and the code are GPL, the armour material
+   (section 3) is AFL-3.0. They are separate files, each under its own licence.
+   JEDIGD gave written permission (private message to Kragnoth, 2026-12-16) to
+   combine the armour suits and the guns in one mod, with proper credit.

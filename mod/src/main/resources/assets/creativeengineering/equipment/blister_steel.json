@@ -1,0 +1,7 @@
+{
+  "layers": {
+    "humanoid": [{ "texture": "creativeengineering:blister_steel" }],
+    "humanoid_leggings": [{ "texture": "creativeengineering:blister_steel" }],
+    "humanoid_baby": [{ "texture": "creativeengineering:blister_steel" }]
+  }
+}

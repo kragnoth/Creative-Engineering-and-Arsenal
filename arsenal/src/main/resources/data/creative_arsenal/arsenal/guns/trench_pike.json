@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:trench_pike. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "rounds",
+  "reload_sounds": "bolt",
+  "capacity": 5,
+  "damage": 10,
+  "velocity": 7.5,
+  "spread": 0.7,
+  "reload_ticks": 60,
+  "cooldown": 18,
+  "recoil": 7,
+  "bayonet": 6,
+  "muzzle": [
+    2.095,
+    0.352,
+    0.269
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "creative_arsenal:casing",
+  "loops": 1,
+  "results": [
+    {
+      "id": "creative_arsenal:shotgun_shell",
+      "count": 3
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_cartridge",
+        "minecraft:gravel"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_cartridge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_cartridge",
+        "minecraft:gunpowder"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_cartridge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_cartridge",
+        "creativeengineering:paraffin_wax"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_cartridge"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        "creative_arsenal:incomplete_cartridge"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_cartridge"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_arsenal:incomplete_cartridge"
+  }
+}

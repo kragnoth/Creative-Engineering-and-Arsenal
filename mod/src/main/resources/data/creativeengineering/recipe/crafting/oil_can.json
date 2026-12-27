@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " N ",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "N": "#c:nuggets/brass",
+    "S": "#c:plates/iron"
+  },
+  "result": {
+    "id": "creativeengineering:oil_can",
+    "count": 1
+  }
+}

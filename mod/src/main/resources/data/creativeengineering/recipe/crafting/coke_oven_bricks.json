@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "key": {
+    "B": "minecraft:brick",
+    "S": "#c:plates/blister_steel"
+  },
+  "result": {
+    "id": "creativeengineering:coke_oven_bricks",
+    "count": 2
+  }
+}

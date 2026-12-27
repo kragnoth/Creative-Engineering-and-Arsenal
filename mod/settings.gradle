@@ -1,0 +1,26 @@
+pluginManagement {
+    repositories {
+        mavenLocal()
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'creativeengineering'
+
+// Create on 26.1.2 = create-reforged, compiled from its checkout (no jar to copy).
+def minamalism = file(providers.gradleProperty('minamalism_dir').getOrElse('../../create-reforged'))
+if (!new File(minamalism, 'build.gradle').exists()) {
+    throw new GradleException("Needs a create-reforged checkout at ${minamalism} (set minamalism_dir).")
+}
+includeBuild(minamalism) {
+    dependencySubstitution { substitute module('com.simibubi.create:create') using project(':') }
+}
+
+// Creative Arsenal (guns and suits) sits beside this folder and is built with it.
+include 'arsenal'
+project(':arsenal').projectDir = file('../arsenal')

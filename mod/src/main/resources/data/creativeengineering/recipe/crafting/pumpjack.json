@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "SAS",
+    "PPP"
+  ],
+  "key": {
+    "G": "#c:gears/steel",
+    "S": "create:shaft",
+    "A": "create:andesite_casing",
+    "P": "#c:plates/steel"
+  },
+  "result": {
+    "id": "creativeengineering:pumpjack",
+    "count": 1
+  }
+}

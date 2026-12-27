@@ -1,0 +1,72 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): some raiders on patrol or in a raid wear the Trench Kit. A captain keeps the banner on its head. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_armour",
+  "conditions": {
+    "mobs": [
+      "minecraft:pillager",
+      "minecraft:vindicator"
+    ],
+    "spawn_types": [
+      "patrol",
+      "event"
+    ],
+    "chance": 0.1
+  },
+  "equipment": {
+    "mode": "fill_empty",
+    "sets": [
+      {
+        "weight": 3,
+        "head": {
+          "item": "creative_arsenal:trench_kit_helmet"
+        }
+      },
+      {
+        "weight": 3,
+        "chest": {
+          "item": "creative_arsenal:trench_kit_chestplate"
+        }
+      },
+      {
+        "weight": 2,
+        "legs": {
+          "item": "creative_arsenal:trench_kit_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:trench_kit_boots"
+        }
+      },
+      {
+        "weight": 2,
+        "head": {
+          "item": "creative_arsenal:trench_kit_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:trench_kit_chestplate"
+        }
+      },
+      {
+        "weight": 1,
+        "head": {
+          "item": "creative_arsenal:trench_kit_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:trench_kit_chestplate"
+        },
+        "legs": {
+          "item": "creative_arsenal:trench_kit_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:trench_kit_boots"
+        }
+      }
+    ],
+    "drop_chance": {
+      "head": 0.025,
+      "chest": 0.025,
+      "legs": 0.025,
+      "feet": 0.025
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_chain",
+    "minecraft:iron_chain",
+    "create:andesite_alloy"
+  ],
+  "result": {
+    "id": "creativeengineering:drive_belt",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:coil_repeater. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "magazine",
+  "reload_sounds": "heavy_mag",
+  "capacity": 47,
+  "damage": 7,
+  "velocity": 7.5,
+  "spread": 1.5,
+  "reload_ticks": 90,
+  "cooldown": 5,
+  "recoil": 4,
+  "draw": 20,
+  "muzzle": [
+    1.962,
+    0.395,
+    0.349
+  ]
+}

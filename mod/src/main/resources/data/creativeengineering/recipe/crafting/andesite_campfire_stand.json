@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "create:andesite_scaffolding",
+    "create:andesite_alloy"
+  ],
+  "result": {
+    "id": "creativeengineering:andesite_campfire_stand",
+    "count": 1
+  }
+}

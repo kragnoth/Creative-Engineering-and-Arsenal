@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:drum_shotgun (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:shotgun_shell",
+  "per_item": 1,
+  "capacity": 12,
+  "pellets": 7,
+  "damage": 3.5,
+  "velocity": 4.0,
+  "spread": 8.0,
+  "reload_ticks": 100,
+  "cooldown": 7,
+  "recoil": 9.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "magazine",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.292,
+    0.36,
+    0.233
+  ]
+}

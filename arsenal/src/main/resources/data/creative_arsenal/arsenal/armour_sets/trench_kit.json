@@ -1,0 +1,23 @@
+{
+  "_about": "Set bonuses for Trench (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 2,
+      "when": "always",
+      "gun_spread": 0.85
+    },
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "gun_reload": 0.8,
+      "gun_spread": 0.85
+    }
+  ]
+}

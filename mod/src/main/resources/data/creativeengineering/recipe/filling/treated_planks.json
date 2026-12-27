@@ -1,0 +1,15 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    "#minecraft:planks",
+    {
+      "ingredient": "#c:creosote",
+      "amount": 125
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:treated_planks"
+    }
+  ]
+}

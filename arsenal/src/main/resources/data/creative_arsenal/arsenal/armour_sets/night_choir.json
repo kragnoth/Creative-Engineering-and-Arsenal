@@ -1,0 +1,28 @@
+{
+  "_about": "Set bonuses for Night Choir (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 2,
+      "when": "always",
+      "immune": [
+        "minecraft:darkness"
+      ]
+    },
+    {
+      "pieces": 4,
+      "when": "dark",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.1,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:attack_damage",
+          "amount": 2,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

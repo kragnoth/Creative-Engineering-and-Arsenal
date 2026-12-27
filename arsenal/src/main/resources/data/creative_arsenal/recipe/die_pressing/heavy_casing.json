@@ -1,0 +1,11 @@
+{
+  "type": "creativeengineering:die_pressing",
+  "die": "creative_arsenal:casing_die",
+  "ingredient": "#c:plates/steel",
+  "results": [
+    {
+      "id": "creative_arsenal:heavy_casing",
+      "count": 2
+    }
+  ]
+}

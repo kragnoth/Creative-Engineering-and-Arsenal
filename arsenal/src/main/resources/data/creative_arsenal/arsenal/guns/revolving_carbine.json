@@ -1,0 +1,18 @@
+{
+  "_comment": "Stats for creative_arsenal:revolving_carbine. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "rounds",
+  "reload_sounds": "revolver",
+  "capacity": 6,
+  "damage": 8,
+  "velocity": 6.5,
+  "spread": 0.9,
+  "reload_ticks": 66,
+  "cooldown": 12,
+  "recoil": 6,
+  "muzzle": [
+    1.323,
+    0.349,
+    0.143
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_comment": "Stats for creative_arsenal:rivet_driver. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rivet",
+  "reload_style": "magazine",
+  "reload_sounds": "air_mag",
+  "report": "pneumatic",
+  "shot": "pierce",
+  "air": 2,
+  "capacity": 12,
+  "damage": 9,
+  "velocity": 6,
+  "spread": 1,
+  "reload_ticks": 60,
+  "cooldown": 10,
+  "recoil": 6,
+  "draw": 20,
+  "on_hit": [
+    {
+      "effect": "minecraft:slowness",
+      "ticks": 60,
+      "amplifier": 2
+    }
+  ],
+  "muzzle": [
+    1.556,
+    0.346,
+    0.407
+  ]
+}

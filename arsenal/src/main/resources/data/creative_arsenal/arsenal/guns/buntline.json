@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:buntline. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:pistol_round",
+  "reload_style": "rounds",
+  "reload_sounds": "revolver",
+  "capacity": 6,
+  "damage": 7,
+  "velocity": 6.5,
+  "spread": 0.5,
+  "reload_ticks": 54,
+  "cooldown": 9,
+  "recoil": 6,
+  "draw": 5,
+  "muzzle": [
+    2.347,
+    0.358,
+    0.242
+  ]
+}

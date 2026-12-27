@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:grandle_volley_gun. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "fixed",
+  "reload_sounds": "single",
+  "capacity": 1,
+  "pellets": 5,
+  "damage": 5,
+  "velocity": 6,
+  "spread": 3.5,
+  "reload_ticks": 50,
+  "cooldown": 20,
+  "recoil": 14,
+  "muzzle": [
+    1.767,
+    0.352,
+    0.291
+  ]
+}

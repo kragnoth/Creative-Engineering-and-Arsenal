@@ -1,0 +1,50 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "minecraft:paper",
+  "loops": 1,
+  "results": [
+    {
+      "id": "creative_arsenal:workshop_blueprint"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_blueprint",
+        "creative_arsenal:blister_steel_barrel"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_blueprint"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_blueprint",
+        "minecraft:ink_sac"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_blueprint"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        "creative_arsenal:incomplete_blueprint"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_blueprint"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_arsenal:incomplete_blueprint"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:hammer_launcher. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grenade_round",
+  "reload_style": "rounds",
+  "reload_sounds": "tube",
+  "shot": "grenade",
+  "capacity": 4,
+  "damage": 4,
+  "velocity": 1.6,
+  "spread": 1,
+  "reload_ticks": 80,
+  "cooldown": 16,
+  "recoil": 10,
+  "muzzle": [
+    1.731,
+    0.267,
+    0.334
+  ]
+}

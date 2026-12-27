@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "creative_arsenal:gun",
+    "gun": "creative_arsenal:brass_air_rifle"
+  },
+  "oversized_in_gui": true
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:napalm_projector (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:napalm_canister",
+  "per_item": 60,
+  "capacity": 60,
+  "pellets": 2,
+  "damage": 2.0,
+  "velocity": 1.0,
+  "spread": 5.0,
+  "reload_ticks": 60,
+  "cooldown": 2,
+  "recoil": 0.0,
+  "auto": true,
+  "air": 0,
+  "report": "fuel",
+  "shot": "napalm",
+  "spin_up": 0,
+  "draw": 20,
+  "reload_style": "fixed",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.724,
+    0.352,
+    0.237
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:rocket_tube (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rocket",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 10.0,
+  "velocity": 1.6,
+  "spread": 0.3,
+  "reload_ticks": 70,
+  "cooldown": 25,
+  "recoil": 12.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "rocket",
+  "spin_up": 0,
+  "draw": 20,
+  "reload_style": "fixed",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "reload_sounds": "rocket",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.751,
+    0.362,
+    0.272
+  ]
+}

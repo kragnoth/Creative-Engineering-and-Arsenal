@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CBM",
+    "  S"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "B": "creative_arsenal:iron_barrel",
+    "M": "minecraft:flint",
+    "S": "creative_arsenal:gun_stock"
+  },
+  "result": {
+    "id": "creative_arsenal:blunderbuss",
+    "count": 1
+  }
+}

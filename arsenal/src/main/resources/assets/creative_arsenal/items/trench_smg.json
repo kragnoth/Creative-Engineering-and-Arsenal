@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "creative_arsenal:gun",
+    "gun": "creative_arsenal:trench_smg"
+  },
+  "oversized_in_gui": true
+}

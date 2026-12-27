@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/fluid_valve/pointer",
+  "textures": {
+    "2": "creativeengineering:block/steel_valve",
+    "particle": "creativeengineering:block/steel_valve"
+  }
+}

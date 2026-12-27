@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PIF",
+    " W "
+  ],
+  "key": {
+    "P": "create:fluid_pipe",
+    "I": "#c:ingots/iron",
+    "F": "minecraft:flint",
+    "W": "#minecraft:planks"
+  },
+  "result": {
+    "id": "creative_arsenal:pipe_pistol",
+    "count": 1
+  }
+}

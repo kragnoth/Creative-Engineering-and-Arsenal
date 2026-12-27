@@ -1,0 +1,19 @@
+{
+  "_comment": "Stats for creative_arsenal:gilded_glory. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:shotgun_shell",
+  "reload_style": "rounds",
+  "reload_sounds": "tube",
+  "capacity": 7,
+  "pellets": 8,
+  "damage": 3.5,
+  "velocity": 4.5,
+  "spread": 6,
+  "reload_ticks": 70,
+  "cooldown": 12,
+  "recoil": 9,
+  "muzzle": [
+    2.233,
+    0.352,
+    0.283
+  ]
+}

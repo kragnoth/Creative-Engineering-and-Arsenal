@@ -1,0 +1,40 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): away from world spawn, a few zombies and husks scavenged a gun. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:zombie",
+      "minecraft:husk"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "distance_from_spawn": {
+      "min": 400
+    },
+    "chance": 0.03
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creative_arsenal:pipe_pistol",
+        "weight": 4
+      },
+      {
+        "item": "creative_arsenal:scrap_shotgun",
+        "weight": 2
+      },
+      {
+        "item": "creative_arsenal:flintlock_pistol",
+        "weight": 2
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.05
+    }
+  },
+  "add_tags": [
+    "creative_arsenal.rookie"
+  ]
+}

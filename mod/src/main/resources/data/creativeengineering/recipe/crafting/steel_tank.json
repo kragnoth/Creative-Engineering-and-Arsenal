@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "B",
+    "S"
+  ],
+  "key": {
+    "S": "#c:plates/steel",
+    "B": "#c:barrels/wooden"
+  },
+  "result": {
+    "id": "creativeengineering:steel_tank",
+    "count": 1
+  }
+}

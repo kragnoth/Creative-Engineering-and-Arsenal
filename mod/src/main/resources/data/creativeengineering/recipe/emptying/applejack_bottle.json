@@ -1,0 +1,15 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    "creativeengineering:applejack_bottle"
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "creativeengineering:applejack",
+      "amount": 250
+    }
+  ]
+}

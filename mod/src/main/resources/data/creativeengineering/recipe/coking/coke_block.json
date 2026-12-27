@@ -1,0 +1,10 @@
+{
+  "type": "creativeengineering:coking",
+  "ingredient": "minecraft:coal_block",
+  "result": {
+    "id": "creativeengineering:coke_block",
+    "count": 1
+  },
+  "creosote": 2250,
+  "time": 3600
+}

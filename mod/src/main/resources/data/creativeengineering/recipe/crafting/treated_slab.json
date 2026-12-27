@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "creativeengineering:treated_planks"
+  },
+  "result": {
+    "id": "creativeengineering:treated_slab",
+    "count": 6
+  }
+}

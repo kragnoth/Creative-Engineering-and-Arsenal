@@ -1,0 +1,22 @@
+{
+  "_comment": "Stats for creative_arsenal:field_gun. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grenade_round",
+  "reload_style": "fixed",
+  "reload_sounds": "single",
+  "shot": "grenade",
+  "capacity": 1,
+  "damage": 12,
+  "velocity": 4.5,
+  "spread": 0.3,
+  "reload_ticks": 100,
+  "cooldown": 30,
+  "recoil": 18,
+  "draw": 20,
+  "slows_while_firing": true,
+  "muzzle": [
+    2.299,
+    0.287,
+    0.807
+  ],
+  "hold": "heavy"
+}

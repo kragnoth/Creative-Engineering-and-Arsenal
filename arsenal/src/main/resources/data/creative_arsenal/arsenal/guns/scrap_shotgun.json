@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:scrap_shotgun (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grapeshot",
+  "per_item": 1,
+  "capacity": 2,
+  "pellets": 6,
+  "damage": 2.5,
+  "velocity": 3.5,
+  "spread": 10.0,
+  "reload_ticks": 70,
+  "cooldown": 10,
+  "recoil": 10.0,
+  "auto": false,
+  "air": 0,
+  "report": "black_powder",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "muzzle",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.5,
+    0.352,
+    0.296
+  ]
+}

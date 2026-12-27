@@ -1,0 +1,39 @@
+Creative Engineering
+Copyright (c) 2026 Kragnoth
+
+This repository mixes Kragnoth's own work with material derived from other
+projects. Each part is under the licence listed below. They apply to different
+files, so none of them overrides another. Full texts are in LICENSES/.
+Credits and the list of changes made to derived material are in CREDITS.md.
+
+1. Kragnoth's own work: GPL-3.0-or-later (LICENSES/GPL-3.0-or-later.txt)
+   All Java source, tools, dev scripts, data (recipes, loot, lang), docs and the
+   models and textures drawn for this mod, except what sections 2 to 4 list.
+   The addon in arsenal/ has its own LICENSE, CREDITS.md and LICENSES/, which
+   apply to everything in that folder.
+
+2. Protection Pixel by JEDIGD: AFL-3.0 (LICENSES/AFL-3.0.txt)
+   Licensed under the Academic Free License version 3.0
+   - art/protection_pixel/ (staged original assets and decompiled geometry; kept in
+     the private working repository, not in the public one)
+   The art derived from them is in arsenal/, see arsenal/LICENSE.
+
+3. Excalibur resource pack by Maffhew (CC BY-NC-ND 3.0): colours only
+   No picture here is altered from Excalibur any more. item/oil_can.png is our
+   own drawing (section 1) in colours sampled from Excalibur's textures.
+   Older versions did contain altered Excalibur textures. Those were used under Maffhew's waiver, which is to Kragnoth only,
+   and this file passes on no permission to use them.
+
+4. New art that replaced Excalibur textures: see docs/art-sources.md
+   That file lists each texture and where it comes from:
+   - drawn for this mod: section 1
+   - altered from unused-textures by Malcolm Riley: CC BY 4.0
+     (https://creativecommons.org/licenses/by/4.0/)
+   - altered from Mekanism, Copyright (c) 2017-2025 Aidan C. Brady: MIT
+     (LICENSES/MIT-Mekanism.txt)
+
+5. Not covered by this licence
+   - Create's textures are referenced by resource id at runtime, not included.
+     Create's own code (MIT) is a dependency, not part of this repository.
+
+Guns (GPL) and armour (AFL-3.0) in one jar: see the end of arsenal/LICENSE.

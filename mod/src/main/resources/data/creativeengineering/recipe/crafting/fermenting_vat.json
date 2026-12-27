@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " V ",
+    "CBC",
+    "C C"
+  ],
+  "key": {
+    "V": "create:fluid_valve",
+    "B": "create:basin",
+    "C": "#c:plates/copper"
+  },
+  "result": {
+    "id": "creativeengineering:fermenting_vat",
+    "count": 1
+  }
+}

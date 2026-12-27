@@ -1,0 +1,32 @@
+{
+  "_about": "Set bonuses for Prospector's (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 2,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:mining_efficiency",
+          "amount": 2,
+          "operation": "add_value"
+        }
+      ]
+    },
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:block_break_speed",
+          "amount": 0.2,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:luck",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

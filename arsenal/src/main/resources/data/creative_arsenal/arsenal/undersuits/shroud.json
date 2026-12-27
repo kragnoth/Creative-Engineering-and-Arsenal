@@ -1,0 +1,18 @@
+{
+  "_about": "Penumbra Shroud bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "attributes": [
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ],
+      "immune": [
+        "minecraft:darkness"
+      ],
+      "cheat_death": 6000
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/wine_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9039322
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

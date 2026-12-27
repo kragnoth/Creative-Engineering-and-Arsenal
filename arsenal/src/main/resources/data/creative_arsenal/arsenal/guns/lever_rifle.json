@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:lever_rifle (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "per_item": 1,
+  "capacity": 8,
+  "pellets": 1,
+  "damage": 10.0,
+  "velocity": 7.0,
+  "spread": 1.0,
+  "reload_ticks": 80,
+  "cooldown": 14,
+  "recoil": 6.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "rounds",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.694,
+    0.357,
+    0.317
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "_comment": "Stats for creative_arsenal:spark_caster. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "minecraft:redstone",
+  "reload_style": "magazine",
+  "reload_sounds": "air_mag",
+  "report": "pneumatic",
+  "capacity": 12,
+  "damage": 5,
+  "velocity": 6,
+  "spread": 1,
+  "reload_ticks": 50,
+  "cooldown": 8,
+  "recoil": 3,
+  "chain": {
+    "jumps": 2,
+    "range": 4.0,
+    "falloff": 0.6
+  },
+  "muzzle": [
+    1.6,
+    0.352,
+    0.226
+  ]
+}

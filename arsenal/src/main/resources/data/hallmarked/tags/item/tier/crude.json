@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "creative_arsenal:pipe_pistol",
+    "creative_arsenal:flintlock_pistol",
+    "creative_arsenal:musket",
+    "creative_arsenal:blunderbuss",
+    "creative_arsenal:scrap_shotgun",
+    "creative_arsenal:scrapwright_rig_helmet",
+    "creative_arsenal:scrapwright_rig_chestplate",
+    "creative_arsenal:scrapwright_rig_leggings",
+    "creative_arsenal:scrapwright_rig_boots"
+  ]
+}

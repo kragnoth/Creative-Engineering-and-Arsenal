@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "creative_arsenal:canvas_undersuit",
+    "#c:dyes/black",
+    "minecraft:ink_sac"
+  ],
+  "result": {
+    "id": "creative_arsenal:dark_undersuit",
+    "count": 1
+  }
+}

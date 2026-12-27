@@ -1,0 +1,21 @@
+{
+  "_comment": "Stats for creative_arsenal:cogloader. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "reload_style": "magazine",
+  "reload_sounds": "rifle_mag",
+  "auto": true,
+  "capacity": 40,
+  "damage": 6,
+  "velocity": 7,
+  "spread": 2,
+  "reload_ticks": 70,
+  "cooldown": 3,
+  "recoil": 3,
+  "draw": 20,
+  "slows_while_firing": true,
+  "muzzle": [
+    1.996,
+    0.365,
+    0.272
+  ]
+}

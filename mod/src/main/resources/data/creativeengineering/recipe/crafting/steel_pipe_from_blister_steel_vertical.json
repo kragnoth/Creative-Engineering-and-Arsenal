@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S",
+    "I",
+    "S"
+  ],
+  "key": {
+    "S": "#c:plates/blister_steel",
+    "I": "#c:ingots/blister_steel"
+  },
+  "result": {
+    "id": "creativeengineering:steel_pipe",
+    "count": 4
+  }
+}

@@ -1,0 +1,116 @@
+// Creative Arsenal: guns and mech suits, an addon to Creative Engineering (../mod, the root project). Run Gradle from ../mod:
+//   ./gradlew build              both jars
+//   ./gradlew runClient          a client with both mods
+//   ./gradlew runGameTestServer  every test of both mods, headless
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev'
+}
+
+version = mod_version
+group = 'com.kragnoth.creativearsenal'
+
+base {
+    archivesName = arsenal_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+apply from: rootProject.file('gradle/repositories.gradle')
+
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+def ceOutput = rootProject.sourceSets.main.output
+
+dependencies {
+    // Creative Engineering's classes as they are, game tests included: its jar leaves those out
+    compileOnly ceOutput
+    localRuntime ceOutput
+
+    implementation 'com.simibubi.create:create'
+    implementation "net.createmod.catnip:catnip-neoforge:${catnip_version}"
+    implementation "net.createmod.ponder:ponder-neoforge:${ponder_version}"
+    implementation "dev.engine-room.flywheel:flywheel-neoforge:${flywheel_version}"
+
+    // Optional at runtime: Curios body slot for undersuits.
+    compileOnly "top.theillusivec4.curios:curios-neoforge:${curios_version}:api"
+
+    // Optional at runtime: arms mobs by our rules (data/creative_arsenal/mobrules). Only the game tests compile against it.
+    // Kragnoth's own jar. -Pdev_mobrules=false runs without it.
+    def mobRules = rootProject.fileTree(dir: 'libs', include: 'mobrules-*.jar')
+    compileOnly mobRules
+    if (project.dev_mobrules == 'true') {
+        localRuntime mobRules
+    }
+
+    // Dev runs only, never shipped.
+    localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    localRuntime "top.theillusivec4.curios:curios-neoforge:${curios_version}"
+    if (project.dev_jade == 'true') {
+        localRuntime "maven.modrinth:jade:${jade_version}"
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            // own folder: run/ itself holds the 1.21.1 worlds, which 26.1.2 would convert for good
+            gameDirectory = rootProject.file('run/26.1.2')
+            systemProperty 'neoforge.enabledGameTestNamespaces', "${mod_id},${arsenal_id}"
+        }
+        server {
+            server()
+            gameDirectory = rootProject.file('run/26.1.2')
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', "${mod_id},${arsenal_id}"
+        }
+        // ./gradlew runGameTestServer: headless server, runs the playtests, exits.
+        gameTestServer {
+            type = "gameTestServer"
+            gameDirectory = file('build/gametest') // own folder: run/ holds the dev client's worlds, mods and configs
+            systemProperty 'neoforge.enabledGameTestNamespaces', "${mod_id},${arsenal_id}"
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(rootProject.sourceSets.main)
+        }
+        "${arsenal_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = ['minecraft_version', 'minecraft_version_range', 'neo_version', 'neo_version_range', 'loader_version_range',
+            'create_version_range', 'mod_id', 'mod_version', 'mod_authors', 'arsenal_id', 'arsenal_name', 'arsenal_license',
+            'arsenal_description'].collectEntries { [it, project.property(it)] }
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    // Licences and credits travel with the jar.
+    from(['LICENSE', 'CREDITS.md']) { into 'META-INF/licenses' }
+    from('LICENSES') { into 'META-INF/licenses/LICENSES' }
+    // Game tests are for dev runs only.
+    exclude 'com/kragnoth/creativearsenal/gametest/**'
+}

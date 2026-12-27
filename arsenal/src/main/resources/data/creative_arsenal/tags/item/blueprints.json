@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "creative_arsenal:frontier_blueprint",
+    "creative_arsenal:workshop_blueprint",
+    "creative_arsenal:foundry_blueprint",
+    "creative_arsenal:refinery_blueprint",
+    "creative_arsenal:the_penitent_blueprint",
+    "creative_arsenal:choir_rifle_blueprint",
+    "creative_arsenal:the_censer_blueprint",
+    "creative_arsenal:ossuary_repeater_blueprint",
+    "creative_arsenal:the_flayed_god_blueprint",
+    "creative_arsenal:shard_culler_blueprint",
+    "creative_arsenal:lightning_fork_blueprint",
+    "creative_arsenal:blasphemy_blueprint"
+  ]
+}

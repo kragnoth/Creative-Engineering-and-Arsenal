@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/ale_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8762850
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

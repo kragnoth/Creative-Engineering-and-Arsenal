@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/brandy_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -6665700
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

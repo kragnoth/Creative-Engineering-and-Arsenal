@@ -1,0 +1,21 @@
+{
+  "_comment": "Stats for creative_arsenal:punt_gun. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grapeshot",
+  "reload_style": "rounds",
+  "reload_sounds": "break_action",
+  "report": "black_powder",
+  "capacity": 2,
+  "pellets": 14,
+  "damage": 2.5,
+  "velocity": 4,
+  "spread": 10,
+  "reload_ticks": 70,
+  "cooldown": 14,
+  "recoil": 18,
+  "draw": 20,
+  "muzzle": [
+    1.809,
+    0.359,
+    0.322
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/cast_iron"
+  ],
+  "result": {
+    "id": "creativeengineering:cast_iron_nugget",
+    "count": 9
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_about": "Set bonuses for Scrapwright (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:armor",
+          "amount": 2,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:armor_toughness",
+          "amount": 0.5,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

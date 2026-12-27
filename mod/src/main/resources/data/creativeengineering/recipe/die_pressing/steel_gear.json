@@ -1,0 +1,11 @@
+{
+  "type": "creativeengineering:die_pressing",
+  "die": "creativeengineering:gear_die",
+  "ingredient": "#c:plates/steel",
+  "results": [
+    {
+      "id": "creativeengineering:steel_gear",
+      "count": 1
+    }
+  ]
+}

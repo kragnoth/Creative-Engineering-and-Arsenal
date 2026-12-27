@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "minecraft:gravel",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "creative_arsenal:grapeshot",
+    "count": 4
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "minecraft:rotten_flesh",
+    "minecraft:bone_meal",
+    "#creativeengineering:niter_soil"
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:niter",
+      "count": 2
+    }
+  ]
+}

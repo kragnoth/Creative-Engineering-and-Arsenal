@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "CREATIVE_ARSENAL_GUN_ONE_HAND",
+      "constructor": "(ZZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/kragnoth/creativearsenal/client/arsenal/GunArmPoses",
+        "field": "ONE_HAND"
+      }
+    },
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "CREATIVE_ARSENAL_GUN_TWO_HAND",
+      "constructor": "(ZZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/kragnoth/creativearsenal/client/arsenal/GunArmPoses",
+        "field": "TWO_HAND"
+      }
+    },
+    {
+      "enum": "net/minecraft/client/model/HumanoidModel$ArmPose",
+      "name": "CREATIVE_ARSENAL_GUN_HEAVY",
+      "constructor": "(ZZLnet/neoforged/neoforge/client/IArmPoseTransformer;)V",
+      "parameters": {
+        "class": "com/kragnoth/creativearsenal/client/arsenal/GunArmPoses",
+        "field": "HEAVY"
+      }
+    }
+  ]
+}

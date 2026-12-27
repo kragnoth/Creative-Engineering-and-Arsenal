@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SGS",
+    "CXC",
+    "CCC"
+  ],
+  "key": {
+    "S": "#c:plates/steel",
+    "G": "#c:gears/steel",
+    "C": "#c:ingots/cast_iron",
+    "X": "create:shaft"
+  },
+  "result": {
+    "id": "creativeengineering:diesel_crankcase",
+    "count": 1
+  }
+}

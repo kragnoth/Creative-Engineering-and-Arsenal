@@ -1,0 +1,13 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "#c:ingots/iron",
+    "#minecraft:coals",
+    "#minecraft:coals"
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:carbon_packed_iron"
+    }
+  ]
+}

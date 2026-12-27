@@ -1,0 +1,20 @@
+{
+  "_comment": "Stats for creative_arsenal:drum_mortar. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:grenade_round",
+  "reload_style": "rounds",
+  "reload_sounds": "revolver",
+  "shot": "grenade",
+  "capacity": 6,
+  "damage": 4,
+  "velocity": 1.5,
+  "spread": 1.2,
+  "reload_ticks": 120,
+  "cooldown": 14,
+  "recoil": 9,
+  "draw": 20,
+  "muzzle": [
+    1.379,
+    0.36,
+    0.217
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "gun.rustle": {
+    "sounds": [
+      "creative_arsenal:gun/rustle"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.rustle"
+  },
+  "gun.insert": {
+    "sounds": [
+      "creative_arsenal:gun/insert"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.insert"
+  },
+  "gun.pump": {
+    "sounds": [
+      "creative_arsenal:gun/pump"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.pump"
+  },
+  "gun.hiss": {
+    "sounds": [
+      "creative_arsenal:gun/hiss"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.hiss"
+  },
+  "gun.metal": {
+    "sounds": [
+      "creative_arsenal:gun/metal"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.metal"
+  },
+  "gun.mag_out": {
+    "sounds": [
+      "creative_arsenal:gun/mag_out"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.mag_out"
+  },
+  "gun.mag_in": {
+    "sounds": [
+      "creative_arsenal:gun/mag_in"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.mag_in"
+  },
+  "gun.bolt_pull": {
+    "sounds": [
+      "creative_arsenal:gun/bolt_pull"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.bolt_pull"
+  },
+  "gun.bolt_release": {
+    "sounds": [
+      "creative_arsenal:gun/bolt_release"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.bolt_release"
+  },
+  "gun.break_open": {
+    "sounds": [
+      "creative_arsenal:gun/break_open"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.break_open"
+  },
+  "gun.lever": {
+    "sounds": [
+      "creative_arsenal:gun/lever"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.lever"
+  },
+  "gun.rack": {
+    "sounds": [
+      "creative_arsenal:gun/rack"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.rack"
+  },
+  "gun.slide": {
+    "sounds": [
+      "creative_arsenal:gun/slide"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.slide"
+  },
+  "gun.cylinder_open": {
+    "sounds": [
+      "creative_arsenal:gun/cylinder_open"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.cylinder_open"
+  },
+  "gun.cylinder_close": {
+    "sounds": [
+      "creative_arsenal:gun/cylinder_close"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.cylinder_close"
+  },
+  "gun.hammer": {
+    "sounds": [
+      "creative_arsenal:gun/hammer"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.hammer"
+  },
+  "gun.tube_load": {
+    "sounds": [
+      "creative_arsenal:gun/tube_load"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.tube_load"
+  },
+  "gun.canister": {
+    "sounds": [
+      "creative_arsenal:gun/canister"
+    ],
+    "subtitle": "subtitles.creative_arsenal.gun.canister"
+  }
+}

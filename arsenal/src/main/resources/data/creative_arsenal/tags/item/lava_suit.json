@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "creative_arsenal:foundry_plate_helmet",
+    "creative_arsenal:foundry_plate_chestplate",
+    "creative_arsenal:foundry_plate_leggings",
+    "creative_arsenal:foundry_plate_boots"
+  ]
+}

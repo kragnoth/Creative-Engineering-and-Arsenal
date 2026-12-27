@@ -1,0 +1,27 @@
+{
+  "_about": "Canvas Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "attributes": [
+        {
+          "attribute": "minecraft:block_break_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "suits": [
+        "prospectors_kit"
+      ],
+      "pieces": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:luck",
+          "amount": 1,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

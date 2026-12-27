@@ -1,0 +1,22 @@
+{
+  "_comment": "Stats for creative_arsenal:truss_line_thrower. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:harpoon_bolt",
+  "reload_style": "fixed",
+  "reload_sounds": "harpoon",
+  "report": "pneumatic",
+  "shot": "harpoon",
+  "capacity": 1,
+  "damage": 6,
+  "velocity": 5,
+  "spread": 0.4,
+  "reload_ticks": 40,
+  "cooldown": 15,
+  "recoil": 4,
+  "draw": 20,
+  "muzzle": [
+    2.333,
+    0.288,
+    1.018
+  ],
+  "hold": "heavy"
+}

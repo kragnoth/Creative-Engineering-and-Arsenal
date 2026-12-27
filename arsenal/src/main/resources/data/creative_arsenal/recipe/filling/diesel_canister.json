@@ -1,0 +1,15 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    "creative_arsenal:empty_canister",
+    {
+      "ingredient": "#c:diesel",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "creative_arsenal:diesel_canister"
+    }
+  ]
+}

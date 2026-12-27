@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget",
+    "creativeengineering:blister_steel_nugget"
+  ],
+  "result": {
+    "id": "creativeengineering:blister_steel_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_about": "Olive Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "gun_spread": 0.95
+    },
+    {
+      "suits": [
+        "trench_kit"
+      ],
+      "pieces": 2,
+      "gun_reload": 0.95
+    }
+  ]
+}

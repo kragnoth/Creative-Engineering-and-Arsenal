@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "creative_arsenal:canvas_undersuit",
+    "#c:dyes/green"
+  ],
+  "result": {
+    "id": "creative_arsenal:olive_undersuit",
+    "count": 1
+  }
+}

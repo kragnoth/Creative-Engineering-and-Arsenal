@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "creative_arsenal:gun",
+    "gun": "creative_arsenal:magnum_revolver"
+  },
+  "oversized_in_gui": true
+}

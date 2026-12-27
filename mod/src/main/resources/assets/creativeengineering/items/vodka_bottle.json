@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/vodka_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1642766
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

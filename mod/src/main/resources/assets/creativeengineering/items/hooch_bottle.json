@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "creativeengineering:item/hooch_bottle",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2567496
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

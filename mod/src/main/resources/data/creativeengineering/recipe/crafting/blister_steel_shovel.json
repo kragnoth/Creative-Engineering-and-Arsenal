@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#",
+    "S",
+    "S"
+  ],
+  "key": {
+    "#": "#creativeengineering:steel_grade",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "creativeengineering:blister_steel_shovel",
+    "count": 1
+  }
+}

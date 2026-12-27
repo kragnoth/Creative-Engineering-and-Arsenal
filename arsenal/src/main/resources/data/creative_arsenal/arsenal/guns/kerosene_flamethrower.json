@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:kerosene_flamethrower (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:kerosene_canister",
+  "per_item": 80,
+  "capacity": 80,
+  "pellets": 2,
+  "damage": 1.5,
+  "velocity": 0.8,
+  "spread": 6.0,
+  "reload_ticks": 50,
+  "cooldown": 1,
+  "recoil": 0.0,
+  "auto": true,
+  "air": 0,
+  "report": "fuel",
+  "shot": "flame",
+  "spin_up": 0,
+  "draw": 20,
+  "reload_style": "fixed",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    2.201,
+    0.396,
+    0.406
+  ]
+}

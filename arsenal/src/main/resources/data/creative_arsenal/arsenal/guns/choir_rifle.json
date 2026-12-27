@@ -1,0 +1,39 @@
+{
+  "_comment": "Stats for creative_arsenal:choir_rifle (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "per_item": 1,
+  "capacity": 8,
+  "pellets": 1,
+  "damage": 11.0,
+  "velocity": 8.0,
+  "spread": 0.6,
+  "reload_ticks": 70,
+  "cooldown": 12,
+  "recoil": 6.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "rounds",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "reload_sounds": "bolt",
+  "on_hit": [
+    {
+      "effect": "minecraft:glowing",
+      "ticks": 200,
+      "amplifier": 0
+    }
+  ],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.356,
+    0.361,
+    0.245
+  ]
+}

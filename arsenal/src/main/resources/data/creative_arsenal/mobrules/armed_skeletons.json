@@ -1,0 +1,41 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): some skeletons, strays and parched carry black-powder guns. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:skeleton",
+      "minecraft:stray",
+      "minecraft:parched"
+    ],
+    "spawn_types": [
+      "natural",
+      "structure",
+      "spawner"
+    ],
+    "chance": 0.06
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creative_arsenal:musket",
+        "weight": 3
+      },
+      {
+        "item": "creative_arsenal:flintlock_pistol",
+        "weight": 3
+      },
+      {
+        "item": "creative_arsenal:pipe_pistol",
+        "weight": 2
+      },
+      {
+        "item": "creative_arsenal:blunderbuss",
+        "weight": 1
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.04
+    }
+  }
+}

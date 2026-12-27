@@ -1,0 +1,20 @@
+{
+  "_comment": "Stats for creative_arsenal:fan_pistol. Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:pistol_round",
+  "reload_style": "magazine",
+  "reload_sounds": "pistol_mag",
+  "auto": true,
+  "capacity": 20,
+  "damage": 4,
+  "velocity": 5,
+  "spread": 2.5,
+  "reload_ticks": 50,
+  "cooldown": 3,
+  "recoil": 3,
+  "draw": 5,
+  "muzzle": [
+    1.295,
+    0.347,
+    0.17
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:ossuary_repeater (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "per_item": 1,
+  "capacity": 10,
+  "pellets": 1,
+  "damage": 9.0,
+  "velocity": 7.0,
+  "spread": 1.2,
+  "reload_ticks": 60,
+  "cooldown": 8,
+  "recoil": 5.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "magazine",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "regrow_from": "minecraft:bone",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.516,
+    0.351,
+    0.241
+  ]
+}

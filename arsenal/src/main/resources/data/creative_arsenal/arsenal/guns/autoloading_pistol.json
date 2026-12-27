@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:autoloading_pistol (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:pistol_round",
+  "per_item": 1,
+  "capacity": 8,
+  "pellets": 1,
+  "damage": 6.0,
+  "velocity": 5.0,
+  "spread": 2.0,
+  "reload_ticks": 40,
+  "cooldown": 5,
+  "recoil": 4.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 5,
+  "reload_style": "magazine",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "reload_sounds": "pistol_mag",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.052,
+    0.349,
+    0.19
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_about": "Set bonuses for Fogwalker (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.05,
+          "operation": "add_multiplied_base"
+        }
+      ],
+      "effects": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "immune": [
+        "minecraft:darkness",
+        "minecraft:blindness"
+      ]
+    }
+  ]
+}

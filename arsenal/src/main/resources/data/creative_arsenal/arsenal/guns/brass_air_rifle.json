@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:brass_air_rifle (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rivet",
+  "per_item": 1,
+  "capacity": 10,
+  "pellets": 1,
+  "damage": 6.0,
+  "velocity": 5.5,
+  "spread": 0.8,
+  "reload_ticks": 40,
+  "cooldown": 12,
+  "recoil": 2.0,
+  "auto": false,
+  "air": 2,
+  "report": "pneumatic",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "magazine",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.827,
+    0.358,
+    0.29
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:anti_materiel_rifle (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:heavy_round",
+  "per_item": 1,
+  "capacity": 4,
+  "pellets": 1,
+  "damage": 28.0,
+  "velocity": 11.0,
+  "spread": 0.2,
+  "reload_ticks": 90,
+  "cooldown": 30,
+  "recoil": 16.0,
+  "auto": false,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "pierce",
+  "spin_up": 0,
+  "draw": 20,
+  "reload_style": "magazine",
+  "zoom": 0.25,
+  "slows_while_firing": false,
+  "reload_sounds": "heavy_mag",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    2.015,
+    0.342,
+    0.233
+  ]
+}

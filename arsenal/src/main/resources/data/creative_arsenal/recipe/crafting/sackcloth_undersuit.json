@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSC",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": "minecraft:wheat",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "creative_arsenal:sackcloth_undersuit",
+    "count": 1
+  }
+}

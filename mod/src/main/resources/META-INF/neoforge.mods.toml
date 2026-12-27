@@ -1,0 +1,58 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''${mod_description}'''
+credits="Blister steel tools and armour are based on Mekanism by Aidan C. Brady and team (MIT). The blister steel ingot, the nuggets, sulfur, paraffin wax and the treated log are based on unused-textures by Malcolm Riley (CC BY 4.0). The Oil Can uses colours from Excalibur by Maffhew, used with permission."
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Creative Engineering is a Create addon: its recipes, machines and textures use Create's.
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="required"
+    versionRange="${create_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ponder"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.${mod_id}]]
+    modId="tarbound"
+    type="optional"
+    versionRange="[0.67.0-alpha,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jade"
+    type="optional"
+    versionRange="[15.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Press dies (content/metalworking): one @ModifyReturnValue on Create's press recipe lookup. Optional (require=0).
+[[mixins]]
+config = "creativeengineering.mixins.json"

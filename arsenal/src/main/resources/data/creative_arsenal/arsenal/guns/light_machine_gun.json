@@ -1,0 +1,33 @@
+{
+  "_comment": "Stats for creative_arsenal:light_machine_gun (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:rifle_round",
+  "per_item": 1,
+  "capacity": 50,
+  "pellets": 1,
+  "damage": 7.0,
+  "velocity": 7.0,
+  "spread": 3.0,
+  "reload_ticks": 110,
+  "cooldown": 3,
+  "recoil": 2.5,
+  "auto": true,
+  "air": 0,
+  "report": "cartridge",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 20,
+  "reload_style": "magazine",
+  "zoom": 0.0,
+  "slows_while_firing": true,
+  "reload_sounds": "heavy_mag",
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.624,
+    0.35,
+    0.23
+  ]
+}

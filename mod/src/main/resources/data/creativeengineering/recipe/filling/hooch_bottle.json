@@ -1,0 +1,15 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    {
+      "ingredient": "#c:hooch",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:hooch_bottle"
+    }
+  ]
+}

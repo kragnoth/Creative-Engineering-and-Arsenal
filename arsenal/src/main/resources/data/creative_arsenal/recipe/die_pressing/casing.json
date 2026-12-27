@@ -1,0 +1,11 @@
+{
+  "type": "creativeengineering:die_pressing",
+  "die": "creative_arsenal:casing_die",
+  "ingredient": "#c:plates/brass",
+  "results": [
+    {
+      "id": "creative_arsenal:casing",
+      "count": 4
+    }
+  ]
+}

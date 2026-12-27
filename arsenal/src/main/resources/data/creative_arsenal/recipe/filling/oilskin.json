@@ -1,0 +1,15 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    "creative_arsenal:canvas",
+    {
+      "ingredient": "#c:plantoil",
+      "amount": 100
+    }
+  ],
+  "results": [
+    {
+      "id": "creative_arsenal:oilskin"
+    }
+  ]
+}

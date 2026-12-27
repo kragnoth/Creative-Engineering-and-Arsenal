@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "T",
+    "N",
+    "T"
+  ],
+  "key": {
+    "T": "#creativeengineering:treated_logs",
+    "N": "#c:nuggets/iron"
+  },
+  "result": {
+    "id": "creativeengineering:treated_beam",
+    "count": 4
+  }
+}

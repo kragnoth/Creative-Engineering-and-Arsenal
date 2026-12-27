@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBM",
+    " S "
+  ],
+  "key": {
+    "B": "create:fluid_pipe",
+    "M": "minecraft:flint_and_steel",
+    "S": "creative_arsenal:gun_stock"
+  },
+  "result": {
+    "id": "creative_arsenal:scrap_shotgun",
+    "count": 1
+  }
+}

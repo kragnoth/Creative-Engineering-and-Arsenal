@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSC",
+    "CCC",
+    "C C"
+  ],
+  "key": {
+    "C": "creative_arsenal:oilskin",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "creative_arsenal:oilskin_undersuit",
+    "count": 1
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_comment": "Creative Arsenal default (only read when Mob Rules is installed): zombie villagers who once ran a mill. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creative_arsenal_armour",
+  "conditions": {
+    "mobs": [
+      "minecraft:zombie_villager"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "distance_from_spawn": {
+      "min": 1000
+    },
+    "chance": 0.05
+  },
+  "equipment": {
+    "sets": [
+      {
+        "weight": 3,
+        "head": {
+          "item": "creative_arsenal:millwright_harness_helmet"
+        }
+      },
+      {
+        "weight": 3,
+        "chest": {
+          "item": "creative_arsenal:millwright_harness_chestplate"
+        }
+      },
+      {
+        "weight": 2,
+        "legs": {
+          "item": "creative_arsenal:millwright_harness_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:millwright_harness_boots"
+        }
+      },
+      {
+        "weight": 2,
+        "head": {
+          "item": "creative_arsenal:millwright_harness_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:millwright_harness_chestplate"
+        }
+      },
+      {
+        "weight": 1,
+        "head": {
+          "item": "creative_arsenal:millwright_harness_helmet"
+        },
+        "chest": {
+          "item": "creative_arsenal:millwright_harness_chestplate"
+        },
+        "legs": {
+          "item": "creative_arsenal:millwright_harness_leggings"
+        },
+        "feet": {
+          "item": "creative_arsenal:millwright_harness_boots"
+        }
+      }
+    ],
+    "drop_chance": {
+      "head": 0.03,
+      "chest": 0.03,
+      "legs": 0.03,
+      "feet": 0.03
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": "minecraft:leather_boots",
+  "loops": 1,
+  "results": [
+    {
+      "id": "creative_arsenal:salvage_diver_boots"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour",
+        "create:fluid_pipe"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour",
+        "creative_arsenal:brass_mechanism"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour",
+        "#c:plates/copper"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour",
+        "creative_arsenal:rivet"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        "creative_arsenal:incomplete_armour",
+        "creative_arsenal:frontier_blueprint"
+      ],
+      "results": [
+        {
+          "id": "creative_arsenal:incomplete_armour"
+        }
+      ],
+      "keep_held_item": true
+    }
+  ],
+  "transitional_item": {
+    "id": "creative_arsenal:incomplete_armour"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_about": "Sackcloth Undersuit bonuses (content/armour/ArmourSets.java). \"suits\": only under \"pieces\" or more of one of those suits.",
+  "bonuses": [
+    {
+      "lifesteal": 0.02
+    },
+    {
+      "suits": [
+        "penitents_cage"
+      ],
+      "pieces": 2,
+      "attributes": [
+        {
+          "attribute": "minecraft:max_health",
+          "amount": 2,
+          "operation": "add_value"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "ingredient": "#c:heavy_oil",
+      "amount": 50
+    },
+    {
+      "ingredient": "#c:kerosene",
+      "amount": 50
+    }
+  ],
+  "results": [
+    {
+      "id": "creativeengineering:lubricant",
+      "amount": 100
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "_about": "Set bonuses for Foundry (content/armour/ArmourSets.java)",
+  "bonuses": [
+    {
+      "pieces": 2,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:burning_time",
+          "amount": -0.75,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    },
+    {
+      "pieces": 4,
+      "when": "always",
+      "attributes": [
+        {
+          "attribute": "minecraft:knockback_resistance",
+          "amount": 0.2,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:explosion_knockback_resistance",
+          "amount": 0.5,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": -0.08,
+          "operation": "add_multiplied_base"
+        }
+      ]
+    }
+  ]
+}

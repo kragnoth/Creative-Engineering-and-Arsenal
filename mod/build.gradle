@@ -1,0 +1,101 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+apply from: file('gradle/repositories.gradle')
+
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    // Create (create-reforged, substituted from the included build in settings.gradle) and the libraries it needs.
+    implementation 'com.simibubi.create:create'
+    implementation "net.createmod.catnip:catnip-neoforge:${catnip_version}"
+    implementation "net.createmod.ponder:ponder-neoforge:${ponder_version}"
+    implementation "dev.engine-room.flywheel:flywheel-neoforge:${flywheel_version}"
+
+    // Optional at runtime: JEI categories, Jade tooltips.
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
+    compileOnly "maven.modrinth:jade:${jade_version}"
+
+    // Dev runs only, never shipped. 
+    localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    if (project.dev_jade == 'true') {
+        localRuntime "maven.modrinth:jade:${jade_version}"
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    // The everyday runs (runClient, runServer, runGameTestServer) load both mods: ../arsenal/build.gradle.
+    // These two run this mod alone, to check that it needs nothing of the arsenal.
+    runs {
+        baseClient {
+            client()
+            gameDirectory = file('run/base')
+        }
+        baseGameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = file('build/gametest-base')
+        }
+        configureEach {
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            create_version_range   : create_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    // Licences and credits travel with the jar (MIT and CC BY art needs its notices).
+    from(['../LICENSE', '../CREDITS.md', '../docs/art-sources.md']) { into 'META-INF/licenses' }
+    from('../LICENSES') { into 'META-INF/licenses/LICENSES' }
+    // Game tests and their template are for dev runs only.
+    exclude 'com/kragnoth/creativeengineering/gametest/**', 'data/creativeengineering/structure/gametest/**'
+}

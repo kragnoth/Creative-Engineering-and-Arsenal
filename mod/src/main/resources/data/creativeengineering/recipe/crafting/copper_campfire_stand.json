@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "create:copper_scaffolding",
+    "create:copper_sheet"
+  ],
+  "result": {
+    "id": "creativeengineering:copper_campfire_stand",
+    "count": 1
+  }
+}

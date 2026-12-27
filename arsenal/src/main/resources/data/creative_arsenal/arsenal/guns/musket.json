@@ -1,0 +1,32 @@
+{
+  "_comment": "Stats for creative_arsenal:musket (exported from the Java defaults). Every key is optional; GunStatsJson lists them all.",
+  "ammo": "creative_arsenal:powder_and_ball",
+  "per_item": 1,
+  "capacity": 1,
+  "pellets": 1,
+  "damage": 14.0,
+  "velocity": 7.0,
+  "spread": 0.8,
+  "reload_ticks": 70,
+  "cooldown": 20,
+  "recoil": 10.0,
+  "auto": false,
+  "air": 0,
+  "report": "black_powder",
+  "shot": "ball",
+  "spin_up": 0,
+  "draw": 10,
+  "reload_style": "muzzle",
+  "zoom": 0.0,
+  "slows_while_firing": false,
+  "on_hit": [],
+  "lifesteal": 0.0,
+  "cull_below": 0.0,
+  "hunger": 0.0,
+  "bayonet": 0.0,
+  "muzzle": [
+    1.621,
+    0.353,
+    0.285
+  ]
+}
