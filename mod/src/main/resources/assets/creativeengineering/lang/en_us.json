@@ -547,5 +547,7 @@
   "creativeengineering.ponder.lubrication.text_2": "For a Minecraft day it weighs a quarter less on its network: more machines on the same power. Goggles show the time left",
   "creativeengineering.ponder.lubrication.text_3": "Lubricant is heavy oil mixed with kerosene. Fill the can with a Spout, or use it on a tank; a Deployer can use it too",
   "creativeengineering.ponder.tag.creativeengineering": "Creative Engineering",
-  "creativeengineering.ponder.tag.creativeengineering.description": "Steel, engines, brewing, distilling and oil, the Create way"
+  "creativeengineering.ponder.tag.creativeengineering.description": "Steel, engines, brewing, distilling and oil, the Create way",
+  "creativeengineering.configuration.visuals": "Visuals",
+  "creativeengineering.configuration.animateEngines": "Animate Engines"
 }

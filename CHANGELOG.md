@@ -12,6 +12,7 @@ Compared with 0.30.2-alpha for Minecraft 1.21.1. Not all of this has been checke
 - Now for Minecraft 26.1.2 with NeoForge 26.1.2.130 or newer, Java 25 and Create Reforged 6.0.11.11 or newer (below 6.0.12).
 - Guns, ammunition, suits and undersuits are now a separate mod, **Creative Arsenal**. Creative Engineering works without it.
 - Worlds from the 1.21.1 version are not supported.
+- The Config button in the mod list opens NeoForge's config screen for both mods. Server settings are changed there while you're in a world, and count for all your worlds.
 
 ### Creative Engineering
 **New**

@@ -2,7 +2,7 @@ package com.kragnoth.creativearsenal.content.arsenal;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
-/** Arsenal server settings (world/serverconfig/creative_arsenal-server.toml). */
+/** Arsenal server settings (config/creative_arsenal-server.toml, for every world). */
 public final class ArsenalConfig {
     public static final ModConfigSpec SPEC;
     public static final ModConfigSpec.BooleanValue EXPLOSIVES_BREAK_BLOCKS;
