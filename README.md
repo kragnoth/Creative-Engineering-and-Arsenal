@@ -2,7 +2,7 @@
 
 A NeoForge addon for **Create**, for Minecraft 26.1.2. It brings Immersive Engineering and Immersive Petroleum style industry into Create, built the Create way: machines you set up in the world, run by rotation, heat, belts and funnels, without menus. Its own addon, **Creative Arsenal** (guns and mech suits), is in the same repository.
 
-By Kragnoth. Version **0.32.1-alpha**.
+By Kragnoth. Version **1.0.0-beta.1**.
 
 ## What's in it
 - **Steel:** iron to blister steel with a fan, Coke Oven, Blast Furnace for cast iron and steel, blister steel tools and armour.
@@ -25,7 +25,7 @@ With Create Reforged's source checked out beside this repository as `create-refo
 ```
 cd mod; ./gradlew build
 ```
-If the checkout is somewhere else, add `-Pminamalism_dir=<path to it>`. This makes both jars, in `mod/build/libs/` and `arsenal/build/libs/`. `./gradlew runClient` starts a client with both mods, JEI, Jade and Curios (`-Pdev_jade=false` drops Jade); `./gradlew runBaseClient` starts the base mod alone.
+If the checkout is somewhere else, add `-Pcreate_dir=<path to it>`. This makes both jars: `mod/build/libs/creativeengineering-neoforge-26.1.2-<version>.jar` and `arsenal/build/libs/creativearsenal-neoforge-26.1.2-<version>.jar`. `./gradlew runClient` starts a client with both mods, JEI, Jade and Curios (`-Pdev_jade=false` drops Jade); `./gradlew runBaseClient` starts the base mod alone.
 
 Tests, for both mods and for the base alone:
 ```

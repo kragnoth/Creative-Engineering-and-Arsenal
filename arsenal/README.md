@@ -2,11 +2,11 @@
 
 Guns and mech suits for **Create**, as an addon to **Creative Engineering**. Mod id `creative_arsenal`, by Kragnoth.
 
-**Status: alpha.**
+**Status: beta.**
 
 ## Requirements
 
-Version 0.32.1-alpha, always the same as Creative Engineering's.
+Version 1.0.0-beta.1, always the same as Creative Engineering's.
 
 - Minecraft 26.1.2, NeoForge 26.1.2.130 or newer, Java 25
 - Create 6.0.11.11 or newer, below 6.0.12 (on 26.1.2 this is **Create Reforged**, Kragnoth's port)

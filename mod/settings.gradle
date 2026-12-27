@@ -13,11 +13,11 @@ plugins {
 rootProject.name = 'creativeengineering'
 
 // Create on 26.1.2 = create-reforged, compiled from its checkout (no jar to copy).
-def minamalism = file(providers.gradleProperty('minamalism_dir').getOrElse('../../create-reforged'))
-if (!new File(minamalism, 'build.gradle').exists()) {
-    throw new GradleException("Needs a create-reforged checkout at ${minamalism} (set minamalism_dir).")
+def createDir = file(providers.gradleProperty('create_dir').getOrElse('../../create-reforged'))
+if (!new File(createDir, 'build.gradle').exists()) {
+    throw new GradleException("Needs a create-reforged checkout at ${createDir} (set create_dir).")
 }
-includeBuild(minamalism) {
+includeBuild(createDir) {
     dependencySubstitution { substitute module('com.simibubi.create:create') using project(':') }
 }
 

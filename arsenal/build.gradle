@@ -12,7 +12,7 @@ version = mod_version
 group = 'com.kragnoth.creativearsenal'
 
 base {
-    archivesName = arsenal_id
+    archivesName = "creativearsenal-neoforge-${minecraft_version}"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)

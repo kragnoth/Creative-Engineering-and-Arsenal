@@ -2,7 +2,9 @@
 
 For players. Both mods share one version number.
 
-## 0.32.1-alpha for Minecraft 26.1.2
+## 1.0.0-beta.1 for Minecraft 26.1.2
+
+The first beta. Version numbers start over here; the last one before it was 0.32.1-alpha.
 
 Compared with 0.30.2-alpha for Minecraft 1.21.1. Not all of this has been checked in game yet.
 
