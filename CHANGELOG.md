@@ -13,6 +13,9 @@ For players. Both mods share one version number.
 - Works for other mods' spears in the tag `minecraft:spears`. Which ones can be thrown: item tag `creative_arsenal:throwable_spears`.
 - With Better Combat: spears get two thrusts and a sweep, and one mace swing is one slam however many it hits.
 
+**Fixed**
+- The game no longer crashes at startup when Curios isn't installed.
+
 ## 1.0.0-beta.1 for Minecraft 26.1.2
 
 The first beta. Version numbers start over here; the last one before it was 0.32.1-alpha.

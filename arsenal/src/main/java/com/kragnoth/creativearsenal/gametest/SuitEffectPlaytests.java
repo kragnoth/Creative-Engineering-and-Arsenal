@@ -3,6 +3,7 @@ package com.kragnoth.creativearsenal.gametest;
 import com.kragnoth.creativearsenal.CreativeArsenal;
 import com.kragnoth.creativearsenal.content.armour.ArmourSets;
 import com.kragnoth.creativearsenal.content.armour.CuriosCompat;
+import com.kragnoth.creativearsenal.content.armour.CuriosPresent;
 import com.kragnoth.creativearsenal.content.arsenal.ArsenalConfig;
 import com.kragnoth.creativearsenal.content.arsenal.GunItem;
 import com.kragnoth.creativearsenal.registry.ModArsenal;
@@ -303,7 +304,7 @@ public final class SuitEffectPlaytests {
     @GameTest(template = PLAYGROUND, timeoutTicks = 20)
     public static void undersuitAttributes(PlaytestHelper h) {
         record Under(String cloth, String suit, Holder<Attribute> attribute, double amount) {}
-        h.assertTrue(CuriosCompat.LOADED, "Curios is missing from the test run");
+        h.assertTrue(CuriosPresent.LOADED, "Curios is missing from the test run");
         Player p = player(h);
         for (Under u : List.of(new Under("canvas", null, Attributes.BLOCK_BREAK_SPEED, 0.05), new Under("canvas", "prospectors_kit", Attributes.LUCK, 1),
                 new Under("dark", null, Attributes.SNEAKING_SPEED, 0.1),
@@ -331,7 +332,7 @@ public final class SuitEffectPlaytests {
     /** What undersuits do besides attributes: the dark's night vision, the olive's reload, rubber and shroud wards, sackcloth's healing. */
     @GameTest(template = PLAYGROUND, timeoutTicks = 20)
     public static void undersuitEffects(PlaytestHelper h) {
-        h.assertTrue(CuriosCompat.LOADED, "Curios is missing from the test run");
+        h.assertTrue(CuriosPresent.LOADED, "Curios is missing from the test run");
         Player p = player(h);
         for (String suit : List.of("fogwalker", "night_choir")) {
             for (int n : new int[] {1, 2}) {

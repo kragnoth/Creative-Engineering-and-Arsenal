@@ -102,7 +102,7 @@ public final class SuitPlaytests {
         for (String cloth : com.kragnoth.creativearsenal.registry.ModSuits.CLOTHS) {
             h.assertTrue(com.kragnoth.creativearsenal.content.armour.ArmourSets.hasUndersuit(cloth), "no bonuses for undersuit " + cloth);
         }
-        if (com.kragnoth.creativearsenal.content.armour.CuriosCompat.LOADED) {
+        if (com.kragnoth.creativearsenal.content.armour.CuriosPresent.LOADED) {
             Player p = h.makeMockPlayer(GameType.SURVIVAL);
             var olive = new ItemStack(com.kragnoth.creativearsenal.registry.ModSuits.UNDERSUITS.get("olive").get());
             if (com.kragnoth.creativearsenal.content.armour.CuriosCompat.equipBody(p, olive)) {

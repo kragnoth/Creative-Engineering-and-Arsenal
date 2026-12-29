@@ -1,6 +1,7 @@
 package com.kragnoth.creativearsenal;
 
 import com.kragnoth.creativearsenal.content.armour.CuriosCompat;
+import com.kragnoth.creativearsenal.content.armour.CuriosPresent;
 import com.kragnoth.creativearsenal.content.arsenal.ArsenalConfig;
 import com.kragnoth.creativearsenal.demo.ArsenalTestCommands;
 import com.kragnoth.creativearsenal.registry.ModArsenal;
@@ -36,7 +37,7 @@ public final class CreativeArsenal {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOW, SpearThrow::use);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaceSlam::swing);
         modBus.addListener(FMLCommonSetupEvent.class, e -> e.enqueueWork(() -> {
-            if (CuriosCompat.LOADED) {
+            if (CuriosPresent.LOADED) {
                 CuriosCompat.init();
             }
         }));

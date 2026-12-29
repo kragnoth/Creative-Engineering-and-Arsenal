@@ -207,7 +207,7 @@ public final class ArmourSets {
                 }
             }
         }
-        String cloth = CuriosCompat.LOADED ? CuriosCompat.wornCloth(p).orElse(null) : null;
+        String cloth = CuriosPresent.LOADED ? CuriosCompat.wornCloth(p).orElse(null) : null;
         List<Bonus> under = cloth == null ? null : UNDERSUIT_SETS.get(cloth);
         if (under != null) {
             for (int i = 0; i < under.size(); i++) {

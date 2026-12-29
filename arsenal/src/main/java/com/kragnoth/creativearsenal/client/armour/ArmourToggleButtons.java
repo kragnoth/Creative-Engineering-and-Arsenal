@@ -3,6 +3,7 @@ package com.kragnoth.creativearsenal.client.armour;
 import com.kragnoth.creativearsenal.CreativeArsenal;
 import com.kragnoth.creativearsenal.content.armour.ArmourVisibility;
 import com.kragnoth.creativearsenal.content.armour.CuriosCompat;
+import com.kragnoth.creativearsenal.content.armour.CuriosPresent;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractButton;
@@ -48,7 +49,7 @@ public final class ArmourToggleButtons {
 
     /** With its side panel open, Curios puts a screen of its own in place of the inventory, with the same armour slots. */
     private static boolean isCurios(Screen screen) {
-        return CuriosCompat.LOADED && screen instanceof ICuriosScreen;
+        return CuriosPresent.LOADED && screen instanceof ICuriosScreen;
     }
 
     /** Follow the armour slots every frame (recipe book shifts, creative tabs hide them). */

@@ -8,11 +8,10 @@ import top.theillusivec4.curios.api.CuriosApi;
 import top.theillusivec4.curios.api.SlotContext;
 import top.theillusivec4.curios.api.type.capability.ICurioItem;
 
-/** Everything that touches Curios. Only loaded when Curios is installed (check {@link #LOADED} first). */
+/** Everything that touches Curios. Only loaded when Curios is installed (check {@link CuriosPresent#LOADED} first). */
 public final class CuriosCompat {
     private CuriosCompat() {}
 
-    public static final boolean LOADED = net.neoforged.fml.ModList.get() != null && net.neoforged.fml.ModList.get().isLoaded("curios");
 
     /** Common setup: every undersuit is a curio (its slot, body, comes from the curios:body item tag). */
     public static void init() {
