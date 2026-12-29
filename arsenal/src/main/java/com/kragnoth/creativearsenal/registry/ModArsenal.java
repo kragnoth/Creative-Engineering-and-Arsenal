@@ -7,6 +7,7 @@ import com.kragnoth.creativearsenal.content.arsenal.GunStats;
 import com.mojang.serialization.Codec;
 import java.util.List;
 import net.minecraft.core.component.DataComponentType;
+import com.kragnoth.creativearsenal.content.vanilla.ThrownSpear;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.codec.ByteBufCodecs;
@@ -89,6 +90,9 @@ public final class ModArsenal {
     public static final DeferredHolder<EntityType<?>, EntityType<BulletEntity>> BULLET = ENTITIES.register("bullet",
             () -> EntityType.Builder.<BulletEntity>of(BulletEntity::new, MobCategory.MISC).sized(0.15F, 0.15F)
                     .clientTrackingRange(6).updateInterval(1).noSave().build(ResourceKey.create(Registries.ENTITY_TYPE, CreativeArsenal.id("bullet"))));
+    public static final DeferredHolder<EntityType<?>, EntityType<ThrownSpear>> THROWN_SPEAR = ENTITIES.register("thrown_spear",
+            () -> EntityType.Builder.<ThrownSpear>of(ThrownSpear::new, MobCategory.MISC).sized(0.5F, 0.5F).eyeHeight(0.13F)
+                    .clientTrackingRange(4).updateInterval(20).build(ResourceKey.create(Registries.ENTITY_TYPE, CreativeArsenal.id("thrown_spear"))));
 
     // ---- ammunition (first pass: creative tab only; recipes come last, docs/arsenal-spec.md section 4)
     /** Tier 0 / relic muzzle-loader charge: gunpowder, a ball and a paper cartridge. */

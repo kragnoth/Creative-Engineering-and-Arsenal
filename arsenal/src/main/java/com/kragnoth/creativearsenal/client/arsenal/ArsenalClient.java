@@ -20,6 +20,7 @@ public final class ArsenalClient {
     @SubscribeEvent
     static void renderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModArsenal.BULLET.get(), BulletRenderer::new);
+        event.registerEntityRenderer(ModArsenal.THROWN_SPEAR.get(), com.kragnoth.creativearsenal.client.vanilla.ThrownSpearRenderer::new);
     }
 
     @SubscribeEvent

@@ -4,7 +4,12 @@ import com.kragnoth.creativearsenal.content.armour.CuriosCompat;
 import com.kragnoth.creativearsenal.content.arsenal.ArsenalConfig;
 import com.kragnoth.creativearsenal.demo.ArsenalTestCommands;
 import com.kragnoth.creativearsenal.registry.ModArsenal;
+import com.kragnoth.creativearsenal.content.vanilla.MaceSlam;
+import com.kragnoth.creativearsenal.content.vanilla.SpearThrow;
+import com.kragnoth.creativearsenal.content.vanilla.SpearTuning;
+import com.kragnoth.creativearsenal.content.vanilla.VanillaConfig;
 import net.minecraft.resources.Identifier;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -26,6 +31,10 @@ public final class CreativeArsenal {
         container.registerConfig(ModConfig.Type.SERVER, ArsenalConfig.SPEC);
         NeoForge.EVENT_BUS.addListener(RegisterCommandsEvent.class, e -> ArsenalTestCommands.register(e.getDispatcher()));   // /test gun, guns, armed, raiders
         ModArsenal.register(modBus);
+        container.registerConfig(ModConfig.Type.STARTUP, VanillaConfig.SPEC);
+        modBus.addListener(EventPriority.LOWEST, SpearTuning::modify);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOW, SpearThrow::use);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaceSlam::swing);
         modBus.addListener(FMLCommonSetupEvent.class, e -> e.enqueueWork(() -> {
             if (CuriosCompat.LOADED) {
                 CuriosCompat.init();

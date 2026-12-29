@@ -4,7 +4,8 @@
   "package": "com.kragnoth.creativearsenal.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "LivingEntityLavaSuitMixin"
+    "LivingEntityLavaSuitMixin",
+    "MaceItemMixin"
   ],
   "injectors": {
     "defaultRequire": 0

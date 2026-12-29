@@ -28,6 +28,12 @@ Optional:
 
 Blister steel tools and armour are part of Creative Engineering, not of this mod.
 
+### Vanilla's mace and spears
+- A fully charged mace hit slams the ground without a fall: it knocks back everything within 3.5 blocks of the target. Extra damage still takes a fall.
+- Spears are usable on foot: a sword's damage, 1.1 jabs a second, no more blind spot up close. Sneak and right click throws them; Loyalty, Impaling and Channeling work.
+- Switches: `config/creative_arsenal-startup.toml`, the same on the server and its players. Tag for what can be thrown: `creative_arsenal:throwable_spears`.
+- Better Combat is supported and not needed.
+
 ## Building
 
 This mod lives in `arsenal/`, beside Creative Engineering in `mod/`. The two are built together from `mod/`, with Create Reforged's source checked out beside this repository as `create-reforged`:
