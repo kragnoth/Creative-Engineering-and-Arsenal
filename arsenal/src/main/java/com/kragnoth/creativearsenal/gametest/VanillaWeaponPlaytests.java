@@ -3,7 +3,9 @@ package com.kragnoth.creativearsenal.gametest;
 import static com.kragnoth.creativearsenal.gametest.ArsenalPlaytests.shooter;
 
 import com.kragnoth.creativearsenal.CreativeArsenal;
+import com.kragnoth.creativearsenal.content.vanilla.BetterCombatThrust;
 import com.kragnoth.creativearsenal.content.vanilla.MaceSlam;
+import com.kragnoth.creativearsenal.content.vanilla.PlantedThrust;
 import com.kragnoth.creativearsenal.content.vanilla.SpearThrow;
 import com.kragnoth.creativearsenal.content.vanilla.ThrownSpear;
 import com.kragnoth.creativearsenal.registry.ModArsenal;
@@ -156,6 +158,8 @@ public final class VanillaWeaponPlaytests {
     public static void spearsJabUpClose(PlaytestHelper h) {
         ItemStack spear = new ItemStack(Items.IRON_SPEAR);
         Player p = holding(h, spear);
+        p.setPos(p.position().add(0.1, 0, 0));   // a step, or it would be a planted thrust
+        p.tick();
         p.setXRot(35);
         Mob close = pig(h, p, 0, 0.9);
         spear.get(DataComponents.PIERCING_WEAPON).attack(p, EquipmentSlot.MAINHAND);
@@ -261,6 +265,41 @@ public final class VanillaWeaponPlaytests {
         h.succeed();
     }
 
+    /** Half a second of standing still, and no longer than you stand. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 20)
+    public static void standingStillThrustsHarder(PlaytestHelper h) {
+        Player p = holding(h, new ItemStack(Items.IRON_SPEAR));
+        still(p);
+        h.assertTrue(PlantedThrust.ready(p), "not planted after standing still");
+        h.assertTrue(Math.abs(jab(h, p) - 9) < 0.01, "planted: " + jab(h, p) + ", not 6 and a half more");
+        p.setPos(p.position().add(0.1, 0, 0));
+        p.tick();
+        h.assertTrue(!PlantedThrust.ready(p), "still planted after a step");
+        h.assertTrue(Math.abs(jab(h, p) - 6) < 0.01, "after a step: " + jab(h, p) + ", not 6");
+        p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.IRON_SWORD));
+        still(p);
+        h.assertTrue(!PlantedThrust.ready(p), "swords do it too");
+        h.succeed();
+    }
+
+    /** Lets the player stand; the floor of the test must not count as falling. */
+    private static void still(Player p) {
+        Vec3 at = p.position();
+        for (int i = 0; i < PlantedThrust.SET + 30; i++) {
+            p.tick();
+            p.setPos(at.x, p.getY(), at.z);
+        }
+    }
+
+    private static float jab(PlaytestHelper h, Player p) {
+        Mob pig = pig(h, p, 0, 2);
+        pig.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(100);
+        pig.setHealth(100);
+        pig.hurtServer(h.getLevel(), h.getLevel().damageSources().source(net.minecraft.world.damagesource.DamageTypes.SPEAR, p, p), 6);
+        pig.discard();
+        return 100 - pig.getHealth();
+    }
+
     /** With Better Combat installed: our moves for vanilla's spears are the ones it uses, and none reaches further than before. */
     @GameTest(template = PLAYGROUND, timeoutTicks = 20)
     public static void betterCombatKnowsSpears(PlaytestHelper h) throws ReflectiveOperationException {
@@ -270,6 +309,13 @@ public final class VanillaWeaponPlaytests {
             h.assertTrue(moves != null, "Better Combat has no moves for a spear");
             Object[] attacks = (Object[]) moves.getClass().getMethod("attacks").invoke(moves);
             h.assertTrue(attacks.length == 3, attacks.length + " moves, not 3");
+            Player p = holding(h, new ItemStack(Items.IRON_SPEAR));
+            var pick = Class.forName("net.bettercombat.logic.PlayerAttackHelper").getMethod("getCurrentAttack", Player.class, int.class);
+            still(p);
+            h.assertTrue(pick.invoke(null, p, 1).toString().contains(BetterCombatThrust.ANIMATION), "no planted thrust: " + pick.invoke(null, p, 1));
+            p.setPos(p.position().add(0.1, 0, 0));
+            p.tick();
+            h.assertTrue(!pick.invoke(null, p, 1).toString().contains(BetterCombatThrust.ANIMATION), "planted thrust while walking");
             CreativeArsenal.LOGGER.info("Better Combat checked: {}", moves);
         }
         h.succeed();

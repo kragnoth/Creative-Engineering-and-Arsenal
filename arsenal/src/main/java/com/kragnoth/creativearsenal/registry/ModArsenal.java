@@ -65,6 +65,11 @@ public final class ModArsenal {
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> LOADED =
             COMPONENTS.registerComponentType("gun_loaded", b -> b.persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT));
 
+    /** How long a player has stood still. Not saved, not sent: both sides count for themselves. */
+    public static final java.util.function.Supplier<net.neoforged.neoforge.attachment.AttachmentType<com.kragnoth.creativearsenal.content.vanilla.PlantedThrust.Feet>> FEET =
+            com.kragnoth.creativearsenal.content.armour.ArmourVisibility.ATTACHMENTS.register("feet",
+                    () -> net.neoforged.neoforge.attachment.AttachmentType.builder(com.kragnoth.creativearsenal.content.vanilla.PlantedThrust.Feet::new).build());
+
     /** On a spear while its holder aims to throw it. Not saved. */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<net.minecraft.util.Unit>> AIMED =
             COMPONENTS.registerComponentType("spear_aimed", b -> b.networkSynchronized(net.minecraft.util.Unit.STREAM_CODEC).ignoreSwapAnimation());

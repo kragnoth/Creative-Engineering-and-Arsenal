@@ -6,6 +6,7 @@ import com.kragnoth.creativearsenal.content.arsenal.ArsenalConfig;
 import com.kragnoth.creativearsenal.demo.ArsenalTestCommands;
 import com.kragnoth.creativearsenal.registry.ModArsenal;
 import com.kragnoth.creativearsenal.content.vanilla.MaceSlam;
+import com.kragnoth.creativearsenal.content.vanilla.PlantedThrust;
 import com.kragnoth.creativearsenal.content.vanilla.SpearThrow;
 import com.kragnoth.creativearsenal.content.vanilla.SpearTuning;
 import com.kragnoth.creativearsenal.content.vanilla.VanillaConfig;
@@ -34,8 +35,13 @@ public final class CreativeArsenal {
         ModArsenal.register(modBus);
         container.registerConfig(ModConfig.Type.STARTUP, VanillaConfig.SPEC);
         modBus.addListener(EventPriority.LOWEST, SpearTuning::modify);
+        NeoForge.EVENT_BUS.addListener(SpearTuning::use);
+        NeoForge.EVENT_BUS.addListener(SpearTuning::ownDamage);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOW, SpearThrow::use);
         NeoForge.EVENT_BUS.addListener(EventPriority.HIGH, SpearThrow::release);
+        NeoForge.EVENT_BUS.addListener(PlantedThrust::tick);
+        NeoForge.EVENT_BUS.addListener(PlantedThrust::harder);
+        NeoForge.EVENT_BUS.addListener(PlantedThrust::push);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaceSlam::swing);
         modBus.addListener(FMLCommonSetupEvent.class, e -> e.enqueueWork(() -> {
             if (CuriosPresent.LOADED) {

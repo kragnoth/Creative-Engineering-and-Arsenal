@@ -1,5 +1,8 @@
 {
   "values": [
     "#minecraft:spears"
+  ],
+  "remove": [
+    "artifacts:umbrella"
   ]
 }

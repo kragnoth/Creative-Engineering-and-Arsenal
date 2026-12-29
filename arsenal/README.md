@@ -30,7 +30,7 @@ Blister steel tools and armour are part of Creative Engineering, not of this mod
 
 ### Vanilla's mace and spears
 - A fully charged mace hit slams the ground without a fall: it knocks back everything within 3.5 blocks of the target. Extra damage still takes a fall.
-- Spears are usable on foot: a sword's damage, 1.1 jabs a second, no more blind spot up close. Sneak and hold right click, then let go to throw, like a trident; Loyalty, Impaling and Channeling work.
+- Spears are usable on foot: a sword's damage, 1.1 jabs a second, no more blind spot up close. Sneak and hold right click, then let go to throw, like a trident; Loyalty, Impaling and Channeling work. Stand still for half a second and jabs hit half as hard again. Works for Hephaestus' Tools, Neo Vitae and Thaumaturge spears too.
 - Switches: `config/creative_arsenal-startup.toml`, the same on the server and its players. Tag for what can be thrown: `creative_arsenal:throwable_spears`.
 - Better Combat is supported and not needed.
 

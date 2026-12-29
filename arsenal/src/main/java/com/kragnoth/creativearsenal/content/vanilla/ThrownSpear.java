@@ -118,6 +118,7 @@ public final class ThrownSpear extends AbstractArrow {
             if (target instanceof LivingEntity mob) {
                 doKnockback(mob, source);
                 doPostHurtEffects(mob);
+                if (owner instanceof LivingEntity thrower) getWeaponItem().getItem().hurtEnemy(getWeaponItem(), mob, thrower);   // what the spear itself does
             }
         }
         deflect(ProjectileDeflection.REVERSE, target, this.owner, false);

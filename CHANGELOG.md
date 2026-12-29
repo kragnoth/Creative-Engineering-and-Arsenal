@@ -11,6 +11,8 @@ For players. Both mods share one version number.
 - **Thrown spears:** sneak and hold right click to raise the spear, let go to throw, like a trident. Let go within half a second and it stays in your hand. It hits as hard as a full jab, sticks where it lands and stays until you pick it up.
 - Spears take Loyalty, Impaling and Channeling. No Riptide, they have Lunge.
 - Works for other mods' spears in the tag `minecraft:spears`. Which ones can be thrown: item tag `creative_arsenal:throwable_spears`.
+- **Planted thrust:** stand still for half a second with a spear and your jabs do half as much damage again and push harder, until you move. With Better Combat it has its own animation, a full lunge.
+- **Other mods' spears** get all of this too: Hephaestus' Tools, Neo Vitae's sentient spear and Thaumaturge's three. What a spear does on a hit, it also does when thrown. Artifacts' umbrella counts as a spear, but isn't thrown.
 - With Better Combat: spears get a thrust, a sweep and a heavy last thrust, and one mace swing is one slam however many it hits.
 
 **Fixed**

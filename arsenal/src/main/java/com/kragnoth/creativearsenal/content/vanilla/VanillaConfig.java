@@ -8,6 +8,7 @@ public final class VanillaConfig {
     public static final ModConfigSpec.BooleanValue MACE_SLAM;
     public static final ModConfigSpec.BooleanValue SPEARS_ON_FOOT;
     public static final ModConfigSpec.BooleanValue THROW_SPEARS;
+    public static final ModConfigSpec.BooleanValue PLANTED_THRUST;
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
@@ -19,6 +20,8 @@ public final class VanillaConfig {
                 .define("spearsOnFoot", true);
         THROW_SPEARS = b.comment("Sneak and hold use with a spear, then let go to throw it. For every item in the tag creative_arsenal:throwable_spears.")
                 .define("throwSpears", true);
+        PLANTED_THRUST = b.comment("Half a second of standing still with a spear makes its jabs do half as much damage again and push harder, until you move.")
+                .define("plantedThrust", true);
         b.pop();
         SPEC = b.build();
     }
