@@ -35,6 +35,7 @@ public final class CreativeArsenal {
         container.registerConfig(ModConfig.Type.STARTUP, VanillaConfig.SPEC);
         modBus.addListener(EventPriority.LOWEST, SpearTuning::modify);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOW, SpearThrow::use);
+        NeoForge.EVENT_BUS.addListener(EventPriority.HIGH, SpearThrow::release);
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, MaceSlam::swing);
         modBus.addListener(FMLCommonSetupEvent.class, e -> e.enqueueWork(() -> {
             if (CuriosPresent.LOADED) {

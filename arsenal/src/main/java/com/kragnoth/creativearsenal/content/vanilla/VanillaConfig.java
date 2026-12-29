@@ -17,7 +17,7 @@ public final class VanillaConfig {
         SPEARS_ON_FOOT = b.comment("Spears hit like the sword of their material, also up close, and their charge works at walking speed.",
                         "Mobs with spears hit harder too. Must be the same on the server and its players.")
                 .define("spearsOnFoot", true);
-        THROW_SPEARS = b.comment("Sneak and use a spear to throw it. For every item in the tag creative_arsenal:throwable_spears.")
+        THROW_SPEARS = b.comment("Sneak and hold use with a spear, then let go to throw it. For every item in the tag creative_arsenal:throwable_spears.")
                 .define("throwSpears", true);
         b.pop();
         SPEC = b.build();

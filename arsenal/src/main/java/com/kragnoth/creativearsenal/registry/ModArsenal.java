@@ -65,6 +65,10 @@ public final class ModArsenal {
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> LOADED =
             COMPONENTS.registerComponentType("gun_loaded", b -> b.persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT));
 
+    /** On a spear while its holder aims to throw it. Not saved. */
+    public static final DeferredHolder<DataComponentType<?>, DataComponentType<net.minecraft.util.Unit>> AIMED =
+            COMPONENTS.registerComponentType("spear_aimed", b -> b.networkSynchronized(net.minecraft.util.Unit.STREAM_CODEC).ignoreSwapAnimation());
+
     /** Game time a timed reload finishes (present only while reloading). */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Long>> RELOAD_AT =
             COMPONENTS.registerComponentType("gun_reload_at", b -> b.persistent(Codec.LONG).networkSynchronized(ByteBufCodecs.VAR_LONG));

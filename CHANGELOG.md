@@ -8,10 +8,10 @@ For players. Both mods share one version number.
 **New: vanilla's mace and spears.** Each has a switch in `config/creative_arsenal-startup.toml`, read when the game starts.
 - **Mace:** a fully charged hit knocks back everything around its target, without a fall. The extra damage and Wind Burst still take a fall.
 - **Spears on foot:** they do a sword's damage, 1.1 jabs a second, and hit what stands right in front of you. The held charge hurts at walking speed. Their reach is the same as before. Mobs with spears hit harder too.
-- **Thrown spears:** sneak and right click. A spear flies as hard as it jabs, sticks where it lands and stays until you pick it up.
+- **Thrown spears:** sneak and hold right click to raise the spear, let go to throw, like a trident. Let go within half a second and it stays in your hand. It hits as hard as a full jab, sticks where it lands and stays until you pick it up.
 - Spears take Loyalty, Impaling and Channeling. No Riptide, they have Lunge.
 - Works for other mods' spears in the tag `minecraft:spears`. Which ones can be thrown: item tag `creative_arsenal:throwable_spears`.
-- With Better Combat: spears get two thrusts and a sweep, and one mace swing is one slam however many it hits.
+- With Better Combat: spears get a thrust, a sweep and a heavy last thrust, and one mace swing is one slam however many it hits.
 
 **Fixed**
 - The game no longer crashes at startup when Curios isn't installed.

@@ -26,6 +26,7 @@ import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
@@ -92,13 +93,27 @@ public final class VanillaWeaponPlaytests {
         return stack;
     }
 
-    private static ThrownSpear hurl(PlaytestHelper h, Player p) {
+    /** Sneaks, holds use for this long and lets go. */
+    private static void aimAndRelease(PlaytestHelper h, Player p, int ticks) {
         p.setShiftKeyDown(true);
         InteractionResult result = CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND);
         p.setShiftKeyDown(false);
-        h.assertTrue(result == InteractionResult.SUCCESS, "not thrown: " + result);
+        h.assertTrue(result == InteractionResult.CONSUME && p.isUsingItem(), "doesn't aim: " + result);
+        h.assertTrue(p.getMainHandItem().getUseAnimation() == ItemUseAnimation.TRIDENT, "not held like a trident");
+        Vec3 at = p.position();
+        for (int i = 0; i < ticks; i++) {
+            p.tick();
+        }
+        p.setPos(at);
+        p.releaseUsingItem();
+        h.assertTrue(!SpearThrow.aimed(p.getMainHandItem()), "still marked as aimed");
+    }
+
+    private static ThrownSpear hurl(PlaytestHelper h, Player p) {
+        aimAndRelease(h, p, 12);
         List<ThrownSpear> thrown = h.getLevel().getEntitiesOfClass(ThrownSpear.class, p.getBoundingBox().inflate(6));
         h.assertTrue(thrown.size() == 1, thrown.size() + " spears in the air");
+        h.assertTrue(!SpearThrow.aimed(thrown.getFirst().spear()), "flies with the mark of aiming");
         return thrown.getFirst();
     }
 
@@ -157,7 +172,6 @@ public final class VanillaWeaponPlaytests {
         pig.setNoGravity(true);
         ThrownSpear spear = hurl(h, p);
         h.assertTrue(p.getMainHandItem().isEmpty(), "still in hand");
-        h.assertTrue(p.getCooldowns().isOnCooldown(new ItemStack(Items.IRON_SPEAR)), "no pause before the next");
         h.succeedWhen(() -> {
             h.assertTrue(pig.getHealth() == 4, "the pig has " + pig.getHealth() + " health left, not 4");
             h.assertTrue(spear.isAlive() && spears(p) == 0, "gone before it was picked up");
@@ -172,9 +186,33 @@ public final class VanillaWeaponPlaytests {
         h.assertTrue(CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND) == null && spears(p) == 1, "thrown without sneaking");
         p.setShiftKeyDown(true);
         p.getCooldowns().addCooldown(p.getMainHandItem(), 20);
-        h.assertTrue(CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND) == InteractionResult.FAIL && spears(p) == 1, "thrown during the pause");
+        h.assertTrue(CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND) == null, "aimed during a cooldown");
         p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.IRON_SWORD));
         h.assertTrue(CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND) == null, "throws a sword");
+        h.succeed();
+    }
+
+    /** Let go early, or another slot: the spear stays, and is a plain spear again. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 20)
+    public static void aimingCanBeStopped(PlaytestHelper h) {
+        Player p = holding(h, new ItemStack(Items.IRON_SPEAR));
+        aimAndRelease(h, p, 5);
+        h.assertTrue(spears(p) == 1, "thrown after 5 ticks");
+        ItemStack spear = p.getMainHandItem();
+        Mob close = pig(h, p, 0, 2);
+        close.setPos(close.getX(), p.getEyeY() - 0.4, close.getZ());
+        p.setShiftKeyDown(true);
+        CommonHooks.onItemRightClick(p, InteractionHand.MAIN_HAND);
+        p.setShiftKeyDown(false);
+        for (int i = 0; i < 20; i++) {
+            p.setDeltaMovement(0, 0, 0.4);
+            p.tick();
+        }
+        h.assertTrue(close.getHealth() == 10, "charges while it is aimed");
+        p.getInventory().setSelectedSlot((p.getInventory().getSelectedSlot() + 1) % 9);
+        p.tick();
+        h.assertTrue(!p.isUsingItem() && !SpearThrow.aimed(spear) && spears(p) == 1, "another slot leaves it aimed");
+        h.assertTrue(spear.getUseAnimation() == ItemUseAnimation.SPEAR, "no plain spear any more");
         h.succeed();
     }
 
