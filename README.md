@@ -2,7 +2,7 @@
 
 A NeoForge addon for **Create**, for Minecraft 26.1.2. It brings Immersive Engineering and Immersive Petroleum style industry into Create, built the Create way: machines you set up in the world, run by rotation, heat, belts and funnels, without menus. Its own addon, **Creative Arsenal** (guns and mech suits), is in the same repository.
 
-By Kragnoth. Version **1.0.0-beta.2**.
+By Kragnoth. Version **1.0.0-beta.3**.
 
 ## What's in it
 - **Steel:** iron to blister steel with a fan, Coke Oven, Blast Furnace for cast iron and steel, blister steel tools and armour.

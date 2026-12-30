@@ -2,7 +2,9 @@
 
 For players. Both mods share one version number.
 
-## Unreleased
+## 1.0.0-beta.3 for Minecraft 26.1.2
+
+Creative Engineering has no changes, it only shares the number.
 
 ### Creative Arsenal
 **Changed**
