@@ -44,6 +44,8 @@ public final class RoundEffectPlaytests {
     private static final String PLAYGROUND = "gametest/playground";
     /** Lets the light, the mobs' ground contact and chunk sections settle before a round is flown. */
     private static final int SETTLE = 5;
+    /** The same for rounds the server flies itself: right after the start a new round may not tick yet. */
+    private static final int AIRBORNE = 20;
 
     private RoundEffectPlaytests() {}
 
@@ -249,6 +251,105 @@ public final class RoundEffectPlaytests {
             h.assertTrue(Math.abs(lost(z) - 4 * one) < 0.01F, "one pellet " + one + ", four " + lost(z));
             h.succeed();
         }));
+    }
+
+    private static void fire(PlaytestHelper h, Player p, Item item, LivingEntity at) {
+        ItemStack gun = new ItemStack(item);
+        GunItem.setLoaded(gun, 1);
+        p.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, at.position().add(0, 1.4, 0));
+        h.assertTrue(GunItem.fire(h.getLevel(), p, gun), item + " misfired");
+    }
+
+    /** A shotgun blast is one hit: hurt once, for what its pellets would do one by one, armour included. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 40)
+    public static void blastIsOneHit(PlaytestHelper h) {
+        Player p = shooter(h);
+        Zombie z = tough(h, new BlockPos(4, 3, 3));
+        z.setItemSlot(net.minecraft.world.entity.EquipmentSlot.CHEST, new ItemStack(net.minecraft.world.item.Items.DIAMOND_CHESTPLATE));
+        int[] hits = {0}, marked = {0};
+        java.util.function.Consumer<net.neoforged.neoforge.event.entity.living.LivingDamageEvent.Post> count = e -> {
+            if (e.getEntity() == z) {
+                hits[0]++;
+                marked[0] = e.getSource().getDirectEntity().getPersistentData().getIntOr(com.kragnoth.creativearsenal.content.arsenal.Blast.PELLETS, 0);
+            }
+        };
+        int pellets = ModArsenal.PUMP_SHOTGUN.get().stats().pellets();
+        float[] one = {0};
+        h.runAfterDelay(AIRBORNE, () -> {
+            fly(h, p, ModArsenal.PUMP_SHOTGUN.get(), new Vec3(4.5, 4.4, 2.6), new Vec3(4.5, 4.4, 3.5));
+            one[0] = lost(z);
+            h.assertTrue(one[0] > 0, "a single pellet did nothing");
+            z.setHealth(200.0F);
+            p.setPos(h.absoluteVec(new Vec3(4.5, 3.0, 2.8)));
+            net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(count);
+            fire(h, p, ModArsenal.PUMP_SHOTGUN.get(), z);
+        });
+        h.runAfterDelay(AIRBORNE + 5, () -> {
+            net.neoforged.neoforge.common.NeoForge.EVENT_BUS.unregister(count);
+            h.assertTrue(hits[0] == 1, "hurt " + hits[0] + " times");
+            h.assertTrue(marked[0] == pellets, "marked as " + marked[0] + " pellets");
+            h.assertTrue(Math.abs(lost(z) - pellets * one[0]) < 0.05F, "one pellet " + one[0] + ", a blast of " + pellets + ": " + lost(z));
+            h.succeed();
+        });
+    }
+
+    /** A mob pressed against the shooter is hit, however close it stands. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 80)
+    public static void pointBlankHits(PlaytestHelper h) {
+        Player p = shooter(h);
+        Zombie z = tough(h, new BlockPos(4, 3, 7));
+        double[] distances = {0.05, 0.25, 0.5, 0.75, 0.9, 1.1};
+        for (int i = 0; i < distances.length; i++) {
+            double distance = distances[i];
+            h.runAfterDelay(AIRBORNE + 6 * i, () -> {
+                z.setHealth(200.0F);
+                z.setDeltaMovement(Vec3.ZERO);
+                p.setPos(z.position().add(0, 0, -distance));
+                fire(h, p, ModArsenal.MUSKET.get(), z);
+            });
+            h.runAfterDelay(AIRBORNE + 6 * i + 4, () -> h.assertTrue(lost(z) > 0, "missed from " + distance + " blocks: shooter " + p.position() + ", zombie " + z.getBoundingBox()));
+        }
+        h.runAfterDelay(AIRBORNE + 6 * distances.length, h::succeed);
+    }
+
+    /** Whoever stands in the shooter's back is not hit by a shot the other way. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 40)
+    public static void pointBlankSparesBehind(PlaytestHelper h) {
+        Player p = shooter(h);
+        Zombie behind = tough(h, new BlockPos(4, 3, 5)), ahead = tough(h, new BlockPos(4, 3, 8));
+        h.runAfterDelay(AIRBORNE, () -> {
+            p.setPos(behind.position().add(0, 0, 0.1));
+            fire(h, p, ModArsenal.MUSKET.get(), ahead);
+        });
+        h.runAfterDelay(AIRBORNE + 5, () -> {
+            h.assertTrue(lost(behind) == 0 && lost(ahead) > 0, "behind lost " + lost(behind) + ", ahead " + lost(ahead));
+            h.succeed();
+        });
+    }
+
+    /** Nobody is shot through a wall they lean on. */
+    @GameTest(template = PLAYGROUND, timeoutTicks = 40)
+    public static void pointBlankStopsAtWall(PlaytestHelper h) {
+        Player p = shooter(h);
+        wall(h, Blocks.IRON_BARS);
+        h.setBlock(new BlockPos(8, 2, 10), Blocks.STONE);
+        for (int y = 3; y < 5; y++) {
+            for (int x : new int[] {7, 9}) {
+                h.setBlock(new BlockPos(x, y, 10), Blocks.OBSIDIAN);
+            }
+        }
+        Zombie z = tough(h, new BlockPos(8, 3, 10));
+        z.setPos(h.absoluteVec(new Vec3(8.5, 3.0, 10.9)));
+        p.setPos(h.absoluteVec(new Vec3(8.5, 3.0, 10.1)));
+        h.runAfterDelay(AIRBORNE, () -> {
+            p.setPos(h.absoluteVec(new Vec3(8.5, 3.0, 10.1)));
+            z.setPos(h.absoluteVec(new Vec3(8.5, 3.0, 10.9)));
+            fire(h, p, ModArsenal.MUSKET.get(), z);
+        });
+        h.runAfterDelay(AIRBORNE + 5, () -> {
+            h.assertTrue(lost(z) == 0, "hit through the bars");
+            h.succeed();
+        });
     }
 
     /** A harpoon in a wall hauls its shooter toward it and forgets the fall (mobs: harpoonReelsMobIn). */

@@ -24,10 +24,12 @@ import net.minecraft.world.entity.projectile.ItemSupplier;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.BaseFireBlock;
 import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
@@ -46,7 +48,7 @@ import net.minecraft.world.phys.Vec3;
  * <li>NAPALM: burning gel; everything within two blocks of the hit catches fire.</li>
  * <li>GAS: a slow puff that leaves a cloud of blinding, weakening smoke where it lands.</li>
  * </ul>
- * Rounds ignore hurt-cooldown frames, so pellets and flame all land. Not saved with the chunk.
+ * Rounds ignore hurt-cooldown frames, so flame and automatic fire all land; pellets of one shot land as one hit ({@link Blast}). Not saved with the chunk.
  */
 public class BulletEntity extends Projectile implements ItemSupplier {
     private static final EntityDataAccessor<Byte> SHOT = SynchedEntityData.defineId(BulletEntity.class, EntityDataSerializers.BYTE);
@@ -55,6 +57,8 @@ public class BulletEntity extends Projectile implements ItemSupplier {
     private final Set<Integer> pierced = new HashSet<>();
     private float lifesteal, cullBelow, chainRange, chainFalloff, lingerRadius;   // relic traits (GunStats), server only
     private int chainJumps, lingerTicks;
+    private Object volley;      // shared by the pellets of one trigger pull (Blast); null: this round lands alone
+    private Vec3 sweepFrom;     // the shooter's eye, until the first tick
 
     public BulletEntity(EntityType<? extends BulletEntity> type, Level level) {
         super(type, level);
@@ -84,6 +88,15 @@ public class BulletEntity extends Projectile implements ItemSupplier {
         chainFalloff = s.chainFalloff;
         lingerRadius = s.lingerRadius;
         lingerTicks = s.lingerTicks;
+    }
+
+    void setVolley(Object volley) {
+        this.volley = volley;
+    }
+
+    /** The round starts a little in front of the eye; what stands between the two, or around either, is hit as well. */
+    void sweepFrom(Vec3 eye) {
+        sweepFrom = eye;
     }
 
     public GunStats.Shot shot() {
@@ -124,7 +137,10 @@ public class BulletEntity extends Projectile implements ItemSupplier {
     @Override
     public void tick() {
         super.tick();
-        HitResult hit = ProjectileUtil.getHitResultOnMoveVector(this, this::canHitEntity);
+        HitResult hit = pointBlank();
+        if (hit == null) {
+            hit = ProjectileUtil.getHitResultOnMoveVector(this, this::canHitEntity);
+        }
         while (hit.getType() != HitResult.Type.MISS) {
             onHit(hit);
             if (isRemoved()) {
@@ -162,6 +178,35 @@ public class BulletEntity extends Projectile implements ItemSupplier {
             }
             discard();
         }
+    }
+
+    /**
+     * The mob pressed against the muzzle, or null. The sweep along the flight only finds boxes it enters, and this
+     * mob's box already contains the start.
+     */
+    private HitResult pointBlank() {
+        Vec3 eye = sweepFrom;
+        sweepFrom = null;
+        if (eye == null || level().clip(new ClipContext(eye, position(), ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, this)).getType() != HitResult.Type.MISS) {
+            return null;
+        }
+        EntityHitResult nearest = null;
+        double distance = Double.MAX_VALUE;
+        for (Entity e : level().getEntities(this, new AABB(eye, position()), this::canHitEntity)) {
+            if (e == getOwner()) {
+                continue;
+            }
+            boolean around = e.getBoundingBox().contains(eye);
+            if (around && (e.getX() - eye.x) * getDeltaMovement().x + (e.getZ() - eye.z) * getDeltaMovement().z <= 0) {
+                continue;       // the shot goes away from it: a friend in the same spot, a mob at the shooter's back
+            }
+            Vec3 at = around ? eye : e.getBoundingBox().clip(eye, position()).orElse(position());
+            if (at.distanceToSqr(eye) < distance) {
+                distance = at.distanceToSqr(eye);
+                nearest = new EntityHitResult(e, at);
+            }
+        }
+        return nearest;
     }
 
     /** Balls and heavy rounds are drawn by the client's tracer (ArsenalNetwork.Shot); tell it where this one stopped. */
@@ -238,12 +283,10 @@ public class BulletEntity extends Projectile implements ItemSupplier {
             discard();
             return;
         }
-        target.invulnerableTime = 0;
-        float before = target instanceof LivingEntity l0 ? l0.getHealth() : 0.0F;
-        target.hurtServer(sl, source(target), damage);
-        if (target instanceof LivingEntity living) {
-            hitEffects.forEach(e -> living.addEffect(new MobEffectInstance(e)));
-            relicHit(living, Math.max(0.0F, before - living.getHealth()));
+        if (volley != null) {
+            Blast.add(volley, target, this);
+        } else {
+            strike(sl, target, 1);
         }
         switch (shot()) {
             case FLAME -> target.igniteForSeconds(4.0F);
@@ -268,6 +311,19 @@ public class BulletEntity extends Projectile implements ItemSupplier {
             default -> {}
         }
         discard();
+    }
+
+    /** The hit itself, with the damage of this many pellets. */
+    void strike(ServerLevel sl, Entity target, int pellets) {
+        damage *= pellets;
+        getPersistentData().putInt(Blast.PELLETS, pellets);
+        target.invulnerableTime = 0;
+        float before = target instanceof LivingEntity l0 ? l0.getHealth() : 0.0F;
+        target.hurtServer(sl, source(target), damage);
+        if (target instanceof LivingEntity living) {
+            hitEffects.forEach(e -> living.addEffect(new MobEffectInstance(e)));
+            relicHit(living, Math.max(0.0F, before - living.getHealth()));
+        }
     }
 
     @Override

@@ -2,6 +2,15 @@
 
 For players. Both mods share one version number.
 
+## Unreleased
+
+### Creative Arsenal
+**Changed**
+- **A shotgun blast is one hit.** Pellets that reach the same target together add up to a single hit, so thorns and mobs that answer a hit do it once per shot. Damage, armour and knockback are as before. The same goes for every weapon that fires several rounds at once.
+
+**Fixed**
+- Shots no longer pass through a mob that stands right up against you.
+
 ## 1.0.0-beta.2 for Minecraft 26.1.2
 
 Creative Engineering has no changes, it only shares the number.

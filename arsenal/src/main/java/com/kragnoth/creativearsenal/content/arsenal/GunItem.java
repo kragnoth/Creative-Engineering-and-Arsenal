@@ -476,10 +476,13 @@ public class GunItem extends Item {
     public static void discharge(ServerLevel level, LivingEntity shooter, ItemStack gun, GunStats s, Vec3 muzzle, Vec3 gunMuzzle,
             float xRot, float yRot, float spreadScale) {
         List<BulletEntity> traced = new java.util.ArrayList<>();
+        Object volley = s.pellets > 1 ? new Object() : null;
         for (int i = 0; i < s.pellets; i++) {
             BulletEntity b = new BulletEntity(level, shooter, s.damage, s.shot);
             s.onHit.forEach(e -> b.addHitEffect(e.get()));
             b.setRelicTraits(s);
+            b.setVolley(volley);
+            b.sweepFrom(shooter.getEyePosition());
             b.setPos(muzzle);
             b.shootFromRotation(shooter, xRot, yRot, 0.0F, s.velocity, s.spread * spreadScale);
             level.addFreshEntity(b);
